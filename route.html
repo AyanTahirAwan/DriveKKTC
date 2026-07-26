@@ -2,15 +2,119 @@
 
 <html lang="eng-US">
     <head>
-        <meta charset=""utf-8/>
+        <meta charset="utf-8"/>
         <meta name="viewport" content="width=device-width"/>
         <title> Itinerary</title>
         <link rel="stylesheet" href="page.css">
         <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     </head>
-    <body>
+    <body> 
+        <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+            <symbol  id="badge-turkish-lira" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M11 7v10a5 5 0 0 0 5-5" /><path d="m15 8-6 3" /><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /></symbol>
+            <symbol  id="bed-single" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M3 20v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8" /><path d="M5 10V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4" /><path d="M3 18h18" /></symbol>
+            <symbol  id="binoculars" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M10 10h4" /><path d="M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3" /><path d="M20 21a2 2 0 0 0 2-2v-3.851c0-1.39-2-2.962-2-4.829V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z" /><path d="M 22 16 L 2 16" /><path d="M4 21a2 2 0 0 1-2-2v-3.851c0-1.39 2-2.962 2-4.829V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z" /><path d="M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3" /></symbol>
+            <symbol  id="car" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" /><circle cx="7" cy="17" r="2" /><path d="M9 17h6" /><circle cx="17" cy="17" r="2" /></symbol>
+            <symbol  id="caravan" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M18 19V9a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v8a2 2 0 0 0 2 2h2" /><path d="M2 9h3a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H2" /><path d="M22 17v1a1 1 0 0 1-1 1H10v-9a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v9" /><circle cx="8" cy="19" r="2" /></symbol>
+            <symbol  id="clapperboard" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="m12.296 3.464 3.02 3.956" /><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" /><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><path d="m6.18 5.276 3.1 3.899" /></symbol>
+            <symbol  id="clock" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></symbol>
+            <symbol  id="cloudy" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 12a1 1 0 1 1 0 9H9.006a7 7 0 1 1 6.702-9z" /><path d="M21.832 9A3 3 0 0 0 19 7h-2.207a5.5 5.5 0 0 0-10.72.61" /></symbol>
+            <symbol  id="coffee" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2" /><path d="M14 2v2" /><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" /><path d="M6 2v2" /></symbol>
+            <symbol  id="compass" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /></symbol>
+            <symbol  id="earth" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M21.54 15H17a2 2 0 0 0-2 2v4.54" /><path d="M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" /><path d="M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" /><circle cx="12" cy="12" r="10" /></symbol>
+            <symbol  id="flame-kindling" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 3 2.5 3.5 3.5 4.5A5 5 0 0 1 17 10a5 5 0 1 1-10 0c0-.3 0-.6.1-.9a2 2 0 1 0 3.3-2C8 4.5 11 2 12 2Z" /><path d="m5 22 14-4" /><path d="m5 18 14 4" /></symbol>
+            <symbol  id="flower" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3" /><path d="M12 16.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 1 1 4.5 4.5 4.5 4.5 0 1 1-4.5 4.5" /><path d="M12 7.5V9" /><path d="M7.5 12H9" /><path d="M16.5 12H15" /><path d="M12 16.5V15" /><path d="m8 8 1.88 1.88" /><path d="M14.12 9.88 16 8" /><path d="m8 16 1.88-1.88" /><path d="M14.12 14.12 16 16" /></symbol>
+            <symbol  id="gamepad-2" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="11" y2="11" /><line x1="8" x2="8" y1="9" y2="13" /><line x1="15" x2="15.01" y1="12" y2="12" /><line x1="18" x2="18.01" y1="10" y2="10" /><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" /></symbol>
+            <symbol  id="heart" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></symbol>
+            <symbol  id="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></symbol>
+            <symbol  id="map-pinned" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0" /><circle cx="12" cy="8" r="2" /><path d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712" /></symbol>
+            <symbol  id="message-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol>
+            <symbol  id="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol>
+            <symbol  id="mountain" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z" /></symbol>
+            <symbol  id="music" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13" /><circle cx="6" cy="18" r="3" /><circle cx="18" cy="16" r="3" /></symbol>
+            <symbol  id="navigation" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11" /></symbol>
+            <symbol  id="parasol" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 11.134 18.196 21" /><path d="M20.425 5.299a10 10 0 0 0-16.941 9.78c.183.563.843.774 1.355.478L20.16 6.711c.512-.296.66-.973.264-1.413" /><path d="M21 21H3" /></symbol>
+            <symbol  id="phone" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol>
+            <symbol  id="pizza" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="m12 14-1 1" /><path d="m13.75 18.25-1.25 1.42" /><path d="M17.775 5.654a15.68 15.68 0 0 0-12.121 12.12" /><path d="M18.8 9.3a1 1 0 0 0 2.1 7.7" /><path d="M21.964 20.732a1 1 0 0 1-1.232 1.232l-18-5a1 1 0 0 1-.695-1.232A19.68 19.68 0 0 1 15.732 2.037a1 1 0 0 1 1.232.695z" /></symbol>
+            <symbol  id="plane" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" /></symbol>
+            <symbol  id="road" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v4" /><path d="M12 5V3" /><path d="M12 9v3" /><path d="M2.077 18.449A2 2 0 0 0 4 21h16a2 2 0 0 0 1.924-2.55l-4-14A2 2 0 0 0 16 3H8a2 2 0 0 0-1.924 1.45z" /></symbol>
+            <symbol  id="shopping-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1" /><circle cx="19" cy="21" r="1" /><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" /></symbol>
+            <symbol  id="sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></symbol>
+            <symbol  id="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></symbol>
+            <symbol  id="tree-deciduous" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M8 19a4 4 0 0 1-2.24-7.32A3.5 3.5 0 0 1 9 6.03V6a3 3 0 1 1 6 0v.04a3.5 3.5 0 0 1 3.24 5.65A4 4 0 0 1 16 19Z" /><path d="M12 19v3" /></symbol>
+            <symbol  id="tree-palm" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h2l1-1 1 1h4" /><path d="M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-3l-1-1-1 1h-3" /><path d="M5.89 9.71c-2.15 2.15-2.3 5.47-.35 7.43l4.24-4.25.7-.7.71-.71 2.12-2.12c-1.95-1.96-5.27-1.8-7.42.35" /><path d="M11 15.5c.5 2.5-.17 4.5-1 6.5h4c2-5.5-.5-12-1-14" /></symbol>
+            <symbol  id="utensils" viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" /><path d="M7 2v20" /><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" /></symbol>
+        </svg>           
         <section class="hero">
+            <div class="hero-doodles">
+
+                <svg class="doodle hd1"><use href="#badge-turkish-lira"></use></svg>
+
+                <svg class="doodle hd2"><use href="#bed-single"></use></svg>
+
+                <svg class="doodle hd3"><use href="#binoculars"></use></svg>
+
+                <svg class="doodle hd4"><use href="#car"></use></svg>
+
+                <svg class="doodle hd5"><use href="#caravan"></use></svg>
+
+                <svg class="doodle hd6"><use href="#clapperboard"></use></svg>
+
+                <svg class="doodle hd7"><use href="#clock"></use></svg>
+
+                <svg class="doodle hd8"><use href="#cloudy"></use></svg>
+
+                <svg class="doodle hd9"><use href="#coffee"></use></svg>
+
+                <svg class="doodle hd10"><use href="#compass"></use></svg>
+
+                <svg class="doodle hd11"><use href="#earth"></use></svg>
+
+                <svg class="doodle hd12"><use href="#flame-kindling"></use></svg>
+
+                <svg class="doodle hd13"><use href="#flower"></use></svg>
+
+                <svg class="doodle hd14"><use href="#gamepad-2"></use></svg>
+
+                <svg class="doodle hd15"><use href="#heart"></use></svg>
+
+                <svg class="doodle hd16"><use href="#leaf"></use></svg>
+
+                <svg class="doodle hd17"><use href="#map-pinned"></use></svg>
+
+                <svg class="doodle hd18"><use href="#message-circle"></use></svg>
+
+                <svg class="doodle hd19"><use href="#moon"></use></svg>
+
+                <svg class="doodle hd20"><use href="#mountain"></use></svg>
+
+                <svg class="doodle hd21"><use href="#music"></use></svg>
+
+                <svg class="doodle hd22"><use href="#navigation"></use></svg>
+
+                <svg class="doodle hd23"><use href="#parasol"></use></svg>
+
+                <svg class="doodle hd24"><use href="#phone"></use></svg>
+
+                <svg class="doodle hd25"><use href="#pizza"></use></svg>
+
+                <svg class="doodle hd26"><use href="#plane"></use></svg>
+
+                <svg class="doodle hd27"><use href="#road"></use></svg>
+
+                <svg class="doodle hd28"><use href="#shopping-cart"></use></svg>
+
+                <svg class="doodle hd29"><use href="#sparkles"></use></svg>
+
+                <svg class="doodle hd30"><use href="#sun"></use></svg>
+
+                <svg class="doodle hd31"><use href="#tree-deciduous"></use></svg>
+
+                <svg class="doodle hd32"><use href="#tree-palm"></use></svg>
+
+                <svg class="doodle hd33"><use href="#utensils"></use></svg>
+
+            </div>
             <div class="containerx">
             <div class="hero-content">
                 <h1> Discover <span>Kibris</span>  </h1>
@@ -26,6 +130,75 @@
             </div>
         </section>
         <section class="overview">
+            <div class="overview-doodles">    
+                <svg class="doodle od1"><use href="#badge-turkish-lira"></use></svg>
+
+                <svg class="doodle od2"><use href="#bed-single"></use></svg>
+
+                <svg class="doodle od3"><use href="#binoculars"></use></svg>
+
+                <svg class="doodle od4"><use href="#car"></use></svg>
+
+                <svg class="doodle od5"><use href="#caravan"></use></svg>
+
+                <svg class="doodle od6"><use href="#clapperboard"></use></svg>
+
+                <svg class="doodle od7"><use href="#clock"></use></svg>
+
+                <svg class="doodle od8"><use href="#cloudy"></use></svg>
+
+                <svg class="doodle od9"><use href="#coffee"></use></svg>
+
+                <svg class="doodle od10"><use href="#compass"></use></svg>
+
+                <svg class="doodle od11"><use href="#earth"></use></svg>
+
+                <svg class="doodle od12"><use href="#flame-kindling"></use></svg>
+
+                <svg class="doodle od13"><use href="#flower"></use></svg>
+
+                <svg class="doodle od14"><use href="#gamepad-2"></use></svg>
+
+                <svg class="doodle od15"><use href="#heart"></use></svg>
+
+                <svg class="doodle od16"><use href="#leaf"></use></svg>
+
+                <svg class="doodle od17"><use href="#map-pinned"></use></svg>
+
+                <svg class="doodle od18"><use href="#message-circle"></use></svg>
+
+                <svg class="doodle od19"><use href="#moon"></use></svg>
+
+                <svg class="doodle od20"><use href="#mountain"></use></svg>
+
+                <svg class="doodle od21"><use href="#music"></use></svg>
+
+                <svg class="doodle od22"><use href="#navigation"></use></svg>
+
+                <svg class="doodle od23"><use href="#parasol"></use></svg>
+
+                <svg class="doodle od24"><use href="#phone"></use></svg>
+
+                <svg class="doodle od25"><use href="#pizza"></use></svg>
+
+                <svg class="doodle od26"><use href="#plane"></use></svg>
+
+                <svg class="doodle od27"><use href="#road"></use></svg>
+
+                <svg class="doodle od28"><use href="#shopping-cart"></use></svg>
+
+                <svg class="doodle od29"><use href="#sparkles"></use></svg>
+
+                <svg class="doodle od30"><use href="#sun"></use></svg>
+
+                <svg class="doodle od31"><use href="#tree-deciduous"></use></svg>
+
+                <svg class="doodle od32"><use href="#tree-palm"></use></svg>
+
+                <svg class="doodle od33"><use href="#utensils"></use></svg>
+
+            </div>
+
             <div class="overview-content">
                 <h1> Trip Overview</h1>
             </div>
@@ -45,33 +218,140 @@
         </section>        
                 
                 <section class ="features">
+                
+                        <div class="features-doodles">    
+                            <svg class="doodle fd1"><use href="#badge-turkish-lira"></use></svg>
+
+                            <svg class="doodle fd2"><use href="#bed-single"></use></svg>
+
+                            <svg class="doodle fd3"><use href="#binoculars"></use></svg>
+
+                            <svg class="doodle fd4"><use href="#car"></use></svg>
+
+                            <svg class="doodle fd5"><use href="#caravan"></use></svg>
+
+                            <svg class="doodle fd6"><use href="#clapperboard"></use></svg>
+
+                            <svg class="doodle fd7"><use href="#clock"></use></svg>
+
+                            <svg class="doodle fd8"><use href="#cloudy"></use></svg>
+
+                            <svg class="doodle fd9"><use href="#coffee"></use></svg>
+
+                            <svg class="doodle fd10"><use href="#compass"></use></svg>
+
+                            <svg class="doodle fd11"><use href="#earth"></use></svg>
+
+                            <svg class="doodle fd12"><use href="#flame-kindling"></use></svg>
+
+                            <svg class="doodle fd13"><use href="#flower"></use></svg>
+
+                            <svg class="doodle fd14"><use href="#gamepad-2"></use></svg>
+
+                            <svg class="doodle fd15"><use href="#heart"></use></svg>
+
+                            <svg class="doodle fd16"><use href="#leaf"></use></svg>
+
+                            <svg class="doodle fd17"><use href="#map-pinned"></use></svg>
+
+                            <svg class="doodle fd18"><use href="#message-circle"></use></svg>
+
+                            <svg class="doodle fd19"><use href="#moon"></use></svg>
+
+                            <svg class="doodle fd20"><use href="#mountain"></use></svg>
+
+                            <svg class="doodle fd21"><use href="#music"></use></svg>
+
+                            <svg class="doodle fd22"><use href="#navigation"></use></svg>
+
+                            <svg class="doodle fd23"><use href="#parasol"></use></svg>
+
+                            <svg class="doodle fd24"><use href="#phone"></use></svg>
+
+                            <svg class="doodle fd25"><use href="#pizza"></use></svg>
+
+                            <svg class="doodle fd26"><use href="#plane"></use></svg>
+
+                            <svg class="doodle fd27"><use href="#road"></use></svg>
+
+                            <svg class="doodle fd28"><use href="#shopping-cart"></use></svg>
+
+                            <svg class="doodle fd29"><use href="#sparkles"></use></svg>
+
+                            <svg class="doodle fd30"><use href="#sun"></use></svg>
+
+                            <svg class="doodle fd31"><use href="#tree-deciduous"></use></svg>
+
+                            <svg class="doodle fd32"><use href="#tree-palm"></use></svg>
+
+                            <svg class="doodle fd33"><use href="#utensils"></use></svg>
+
+                        </div>
                     <div class="cards">
-                    <div class="C1">
-                        <h2 class="C1-T">Travel Pace</h2>
-                        <p class="C1-D">Fast</p>
-                    </div>
-                    <div class="C2">
-                        <h2 class="C2-T">Per day</h2>
-                        <p class="C2-D">160km</p>
-                    </div>
-                    <div class="C3">
-                        <h2 class="C3-T">Stay</h2>
-                        <p class="C3-D">Max.1 Night Each City</p>
-                    </div>
-                    <div class="C4">
-                        <h2 class="C4-T">Available Travel Season</h2>
-                        <p class="C4-D">Mid June- End August</p>
-                    </div>
-                                        <div class="C5">
-                        <h2 class="C5-T">Available Travel Season</h2>
-                        <p class="C5-D">Mid June- End August</p>
-                    </div>
+                        
+                        <div class="C1">
+                            <h2 class="C1-T">Travel Pace</h2>
+                            <p class="C1-D">Fast</p>
+                        </div>
+                        <div class="C2">
+                            <h2 class="C2-T">Per day</h2>
+                            <p class="C2-D">160km</p>
+                        </div>
+                        <div class="C3">
+                            <h2 class="C3-T">Stay</h2>
+                            <p class="C3-D">Max.1 Night Each City</p>
+                        </div>
+                        <div class="C4">
+                            <h2 class="C4-T">Available Travel Season</h2>
+                            <p class="C4-D">Mid June- End August</p>
+                        </div>
+                        <div class="C5">
+                            <h2 class="C5-T">Available Travel Season</h2>
+                            <p class="C5-D">Mid June- End August</p>
+                        </div>
                     </div>
                     <p class="explaination"> This itinerary takes 5 days to circle central cities of the Island. Due to standard daily mileage, you can travel at a pace that is not too rushed. If you want to stay in Lefke after the road trip, you will have to return the car to the airport. Walking and the subway are more convenient for sightseeing in Lefke.</p>
            
                 </section>
 
         <section class="sticky-nav">
+            <div class="sticky-nav-doodles">    
+                <svg class="doodle snd1"><use href="#badge-turkish-lira"></use></svg>
+                <svg class="doodle snd2"><use href="#bed-single"></use></svg>
+                <svg class="doodle snd3"><use href="#binoculars"></use></svg>
+                <svg class="doodle snd4"><use href="#car"></use></svg>
+                <svg class="doodle snd5"><use href="#caravan"></use></svg>
+                <svg class="doodle snd6"><use href="#clapperboard"></use></svg>
+                <svg class="doodle snd7"><use href="#clock"></use></svg>
+                <svg class="doodle snd8"><use href="#cloudy"></use></svg>
+                <svg class="doodle snd9"><use href="#coffee"></use></svg>
+                <svg class="doodle snd10"><use href="#compass"></use></svg>
+                <svg class="doodle snd11"><use href="#earth"></use></svg>
+                <svg class="doodle snd12"><use href="#flame-kindling"></use></svg>
+                <svg class="doodle snd13"><use href="#flower"></use></svg>
+                <svg class="doodle snd14"><use href="#gamepad-2"></use></svg>
+                <svg class="doodle snd15"><use href="#heart"></use></svg>
+                <svg class="doodle snd16"><use href="#leaf"></use></svg>
+                <svg class="doodle snd17"><use href="#map-pinned"></use></svg>
+                <svg class="doodle snd18"><use href="#message-circle"></use></svg>
+                <svg class="doodle snd19"><use href="#moon"></use></svg>
+                <svg class="doodle snd20"><use href="#mountain"></use></svg>
+                <svg class="doodle snd21"><use href="#music"></use></svg>
+                <svg class="doodle snd22"><use href="#navigation"></use></svg>
+                <svg class="doodle snd23"><use href="#parasol"></use></svg>
+                <svg class="doodle snd24"><use href="#phone"></use></svg>
+                <svg class="doodle snd25"><use href="#pizza"></use></svg>
+                <svg class="doodle snd26"><use href="#plane"></use></svg>
+                <svg class="doodle snd27"><use href="#road"></use></svg>
+                <svg class="doodle snd28"><use href="#shopping-cart"></use></svg>
+                <svg class="doodle snd29"><use href="#sparkles"></use></svg>
+                <svg class="doodle snd30"><use href="#sun"></use></svg>
+                <svg class="doodle snd31"><use href="#tree-deciduous"></use></svg>
+                <svg class="doodle snd32"><use href="#tree-palm"></use></svg>
+                <svg class="doodle snd33"><use href="#utensils"></use></svg>
+
+            </div>
+
             <button class="Day1" onclick="scrolltoSection('DAY 1')"> DAY 1</button>            
             <button class="Day2" onclick="scrolltoSection('DAY 2')"> DAY 2</button>
             <button class="Day3" onclick="scrolltoSection('DAY 3')"> DAY 3</button>
@@ -80,24 +360,116 @@
         </section>                
 
         <section id="DAY 1">
-            <section class="D1">    
+                    <div class="day1-doodles">    
+                        <svg class="doodle d1d1"><use href="#badge-turkish-lira"></use></svg><svg class="doodle d1d2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1d3"><use href="#binoculars"></use></svg><svg class="doodle d1d4"><use href="#car"></use></svg>
+                        <svg class="doodle d1d5"><use href="#caravan"></use></svg><svg class="doodle d1d6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1d7"><use href="#clock"></use></svg><svg class="doodle d1d8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1d9"><use href="#coffee"></use></svg><svg class="doodle d1d10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1d11"><use href="#earth"></use></svg><svg class="doodle d1d12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1d13"><use href="#flower"></use></svg><svg class="doodle d1d14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1d15"><use href="#heart"></use></svg><svg class="doodle d1d16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1d17"><use href="#map-pinned"></use></svg><svg class="doodle d1d18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1d19"><use href="#moon"></use></svg><svg class="doodle d1d20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1d21"><use href="#music"></use></svg><svg class="doodle d1d22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1d23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1d24"><use href="#phone"></use></svg><svg class="doodle d1d25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1d26"><use href="#plane"></use></svg><svg class="doodle d1d27"><use href="#road"></use></svg>
+                        <svg class="doodle d1d28"><use href="#shopping-cart"></use></svg><svg class="doodle d1d29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1d30"><use href="#sun"></use></svg><svg class="doodle d1d31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1d32"><use href="#tree-palm"></use></svg><svg class="doodle d1d33"><use href="#utensils"></use></svg>
+
+                    </div>
+
+            <section class="D1">
+                    <div class="d1-doodles">    
+                        <svg class="doodle dd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle dd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle dd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle dd4"><use href="#car"></use></svg>
+                        <svg class="doodle dd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle dd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle dd7"><use href="#clock"></use></svg>
+                        <svg class="doodle dd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle dd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle dd10"><use href="#compass"></use></svg>
+                        <svg class="doodle dd11"><use href="#earth"></use></svg>
+                        <svg class="doodle dd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle dd13"><use href="#flower"></use></svg>
+                        <svg class="doodle dd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle dd15"><use href="#heart"></use></svg>
+                        <svg class="doodle dd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle dd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle dd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle dd19"><use href="#moon"></use></svg>
+                        <svg class="doodle dd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle dd21"><use href="#music"></use></svg>
+                        <svg class="doodle dd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle dd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle dd24"><use href="#phone"></use></svg>
+                        <svg class="doodle dd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle dd26"><use href="#plane"></use></svg>
+                        <svg class="doodle dd27"><use href="#road"></use></svg>
+                        <svg class="doodle dd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle dd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle dd30"><use href="#sun"></use></svg>
+                        <svg class="doodle dd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle dd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle dd33"><use href="#utensils"></use></svg>
+                    </div>    
                 <h2> DAY 1 <span class="D1C"> Lefke </span> </h2>
             
-            <section class="D1carousel">    
-                <div>
-                    <button class="D1prev">&#10094;</button>
-                    <div class="D1slides">
-                        <img src="images/aspava.jpeg" class="d1slide active" alt="Aspava">
-                        <img src="images/moar.jpeg" class="d1slide" alt="Moar-Cafe">
-                        <img src="images/lefkepilaji.jpeg" class="d1slide" alt="Lefke-Beach">
-                        <img src="images/vounipalacelefke.jpg" class="d1slide" alt="Vouni-Palace"> 
-                        <img src="images/velmerhotel.jpeg" class="d1slide" alt="Velemer-Hotel">                                               
-                    </div>    
-                    <button class="D1next">&#10095;</button>
-                </div>
-            </section>        
+                <section class="D1carousel">    
+                    <div>
+                        <button class="D1prev">&#10094;</button>
+                        <div class="D1slides">
+                            <img src="images/aspava.jpeg" class="d1slide active" alt="Aspava">
+                            <img src="images/moar.jpeg" class="d1slide" alt="Moar-Cafe">
+                            <img src="images/lefkepilaji.jpeg" class="d1slide" alt="Lefke-Beach">
+                            <img src="images/vounipalacelefke.jpg" class="d1slide" alt="Vouni-Palace"> 
+                            <img src="images/velmerhotel.jpeg" class="d1slide" alt="Velemer-Hotel">                                               
+                        </div>    
+                        <button class="D1next">&#10095;</button>
+                    </div>
+                </section>        
             </section>
             <section class ="D1card">
+                    <div class="d1card-doodles">    
+                        <svg class="doodle dcd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle dcd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle dcd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle dcd4"><use href="#car"></use></svg>
+                        <svg class="doodle dcd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle dcd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle dcd7"><use href="#clock"></use></svg>
+                        <svg class="doodle dcd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle dcd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle dcd10"><use href="#compass"></use></svg>
+                        <svg class="doodle dcd11"><use href="#earth"></use></svg>
+                        <svg class="doodle dcd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle dcd13"><use href="#flower"></use></svg>
+                        <svg class="doodle dcd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle dcd15"><use href="#heart"></use></svg>
+                        <svg class="doodle dcd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle dcd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle dcd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle dcd19"><use href="#moon"></use></svg>
+                        <svg class="doodle dcd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle dcd21"><use href="#music"></use></svg>
+                        <svg class="doodle dcd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle dcd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle dcd24"><use href="#phone"></use></svg>
+                        <svg class="doodle dcd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle dcd26"><use href="#plane"></use></svg>
+                        <svg class="doodle dcd27"><use href="#road"></use></svg>
+                        <svg class="doodle dcd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle dcd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle dcd30"><use href="#sun"></use></svg>
+                        <svg class="doodle dcd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle dcd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle dcd33"><use href="#utensils"></use></svg>
+                    </div>
+
                 <div class="D1cards">
                     <div class="D1C1">                        
                         <h2 class="D1C1-T">Travel Pace</h2>
@@ -110,6 +482,41 @@
                 </div>
             </section>        
             <section class="D1discp">
+                    <div class="d1discp-doodles">    
+                        <svg class="doodle ddd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle ddd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle ddd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle ddd4"><use href="#car"></use></svg>
+                        <svg class="doodle ddd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle ddd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle ddd7"><use href="#clock"></use></svg>
+                        <svg class="doodle ddd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle ddd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle ddd10"><use href="#compass"></use></svg>
+                        <svg class="doodle ddd11"><use href="#earth"></use></svg>
+                        <svg class="doodle ddd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle ddd13"><use href="#flower"></use></svg>
+                        <svg class="doodle ddd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle ddd15"><use href="#heart"></use></svg>
+                        <svg class="doodle ddd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle ddd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle ddd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle ddd19"><use href="#moon"></use></svg>
+                        <svg class="doodle ddd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle ddd21"><use href="#music"></use></svg>
+                        <svg class="doodle ddd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle ddd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle ddd24"><use href="#phone"></use></svg>
+                        <svg class="doodle ddd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle ddd26"><use href="#plane"></use></svg>
+                        <svg class="doodle ddd27"><use href="#road"></use></svg>
+                        <svg class="doodle ddd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle ddd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle ddd30"><use href="#sun"></use></svg>
+                        <svg class="doodle ddd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle ddd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle ddd33"><use href="#utensils"></use></svg>
+                    </div>
             <p class="D1disc">On this day, you will drive from New Ercan Airport directly to Lefke. Check in at the hotel freshen up. If you are looking for breakfast enjoy the beautiful view of the sea at the Moar cafe. Then you will head over to the beaches check out the historical sites. And enjoy the beautifully themed restaurants.</p>
             <hr>                          
             </section>
@@ -117,6 +524,41 @@
             
             
             <section class="D1R">
+                    <div class="d1r-doodles">    
+                        <svg class="doodle d1rd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1rd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1rd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1rd4"><use href="#car"></use></svg>
+                        <svg class="doodle d1rd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1rd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1rd7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1rd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1rd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1rd10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1rd11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1rd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1rd13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1rd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1rd15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1rd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1rd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1rd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1rd19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1rd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1rd21"><use href="#music"></use></svg>
+                        <svg class="doodle d1rd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1rd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1rd24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1rd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1rd26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1rd27"><use href="#road"></use></svg>
+                        <svg class="doodle d1rd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1rd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1rd30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1rd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1rd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1rd33"><use href="#utensils"></use></svg>
+                    </div>
                 <h1 class="D1rt">Recommended Route</h1>
                 
                 <div class="D1-C1">
@@ -370,6 +812,41 @@
             </section>
 
             <section class="D1-Map">
+                    <div class="d1-map-doodles">    
+                        <svg class="doodle d1md1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1md2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1md3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1md4"><use href="#car"></use></svg>
+                        <svg class="doodle d1md5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1md6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1md7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1md8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1md9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1md10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1md11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1md12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1md13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1md14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1md15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1md16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1md17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1md18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1md19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1md20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1md21"><use href="#music"></use></svg>
+                        <svg class="doodle d1md22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1md23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1md24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1md25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1md26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1md27"><use href="#road"></use></svg>
+                        <svg class="doodle d1md28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1md29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1md30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1md31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1md32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1md33"><use href="#utensils"></use></svg>
+                    </div>
                 <h2 class="D1-Map-Title1">Drive and Discover Map</h2>
                 <h2 class="D1-Map-Title2">You can explore the Map here.</h2>
                 <div class="D1-Map-Card">
@@ -393,24 +870,96 @@
             </section>
 
             <section class="D1-Recommendations">
-                <h1 class="D1-Recommendations1">Recommended Hotels</h1>
+                    <div class="rec-doodles">    
+                        <svg class="doodle recd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle recd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle recd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle recd4"><use href="#car"></use></svg>
+                        <svg class="doodle recd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle recd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle recd7"><use href="#clock"></use></svg>
+                        <svg class="doodle recd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle recd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle recd10"><use href="#compass"></use></svg>
+                        <svg class="doodle recd11"><use href="#earth"></use></svg>
+                        <svg class="doodle recd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle recd13"><use href="#flower"></use></svg>
+                        <svg class="doodle recd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle recd15"><use href="#heart"></use></svg>
+                        <svg class="doodle recd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle recd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle recd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle recd19"><use href="#moon"></use></svg>
+                        <svg class="doodle recd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle recd21"><use href="#music"></use></svg>
+                        <svg class="doodle recd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle recd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle recd24"><use href="#phone"></use></svg>
+                        <svg class="doodle recd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle recd26"><use href="#plane"></use></svg>
+                        <svg class="doodle recd27"><use href="#road"></use></svg>
+                        <svg class="doodle recd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle recd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle recd30"><use href="#sun"></use></svg>
+                        <svg class="doodle recd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle recd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle recd33"><use href="#utensils"></use></svg>
+                    </div>
+
                 <div class="D1-R1-disc">
+                    <h1 class="D1-Recommendations1">Recommended Hotels</h1>
                     <img class="D1-R1-img" src="images/velmerhotel.jpeg" alt="Hotel1">
                     <p>On the day of Arrival in Lefke the best place to stay is the 4-star Velmer Hotel. It is the only near to all the amenities and interest points. Bonus points if you go in the Summer around June to End of August as the water park and pool area are open during this time.</p>
                     <a class="D1-R1-link" href="https://www.velmerhotel.com/en/">Book hotel <i class="fa-solid fa-bed"></i></a>
                 </div>
                 <hr>
 
-                <h1 class="D1-Recommendations2">Recommended Resturaunts</h1>
+                
                 <div class="D1-R2-disc">
+                    <h1 class="D1-Recommendations2">Recommended Resturaunts</h1>
                     <img class="D1-R2-img" src="images/aspava.jpeg" alt="Aspava-Resturaunt">
                     <p>Enjoy a Lunch at the Pirate ship themed restaurant in Lefke. They have a variaty of fresh sea food. The place is packed in the Summer so best to make a reservation.</p>
                     <a class="D1-R2-link" href="https://restaurantguru.com/Aspava-Restaurant-Lefke">Book Resturaunt <i class="fa-solid fa-utensils"></i></a>
                 </div>            
-            </section>
+            
             <hr>
         </section>        
             <section class="D1-tips">
+                    <div class="d1-tips-doodles">    
+                        <svg class="doodle d1td1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1td2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1td3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1td4"><use href="#car"></use></svg>
+                        <svg class="doodle d1td5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1td6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1td7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1td8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1td9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1td10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1td11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1td12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1td13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1td14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1td15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1td16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1td17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1td18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1td19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1td20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1td21"><use href="#music"></use></svg>
+                        <svg class="doodle d1td22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1td23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1td24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1td25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1td26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1td27"><use href="#road"></use></svg>
+                        <svg class="doodle d1td28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1td29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1td30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1td31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1td32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1td33"><use href="#utensils"></use></svg>
+                    </div>
                 <h1 class="D1-tips-T"> Expert Tips for the Day</h1>
                 <div class="D1Tips-container">
                     <div class="D1Tips-card1">
@@ -442,7 +991,63 @@
 
 
         <section id="DAY 2">
+                    <div class="day1-doodles">    
+                        <svg class="doodle d1d1"><use href="#badge-turkish-lira"></use></svg><svg class="doodle d1d2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1d3"><use href="#binoculars"></use></svg><svg class="doodle d1d4"><use href="#car"></use></svg>
+                        <svg class="doodle d1d5"><use href="#caravan"></use></svg><svg class="doodle d1d6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1d7"><use href="#clock"></use></svg><svg class="doodle d1d8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1d9"><use href="#coffee"></use></svg><svg class="doodle d1d10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1d11"><use href="#earth"></use></svg><svg class="doodle d1d12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1d13"><use href="#flower"></use></svg><svg class="doodle d1d14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1d15"><use href="#heart"></use></svg><svg class="doodle d1d16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1d17"><use href="#map-pinned"></use></svg><svg class="doodle d1d18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1d19"><use href="#moon"></use></svg><svg class="doodle d1d20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1d21"><use href="#music"></use></svg><svg class="doodle d1d22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1d23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1d24"><use href="#phone"></use></svg><svg class="doodle d1d25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1d26"><use href="#plane"></use></svg><svg class="doodle d1d27"><use href="#road"></use></svg>
+                        <svg class="doodle d1d28"><use href="#shopping-cart"></use></svg><svg class="doodle d1d29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1d30"><use href="#sun"></use></svg><svg class="doodle d1d31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1d32"><use href="#tree-palm"></use></svg><svg class="doodle d1d33"><use href="#utensils"></use></svg>
+
+                    </div>
             <section class="D2">
+                                    <div class="d1-doodles">    
+                        <svg class="doodle dd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle dd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle dd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle dd4"><use href="#car"></use></svg>
+                        <svg class="doodle dd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle dd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle dd7"><use href="#clock"></use></svg>
+                        <svg class="doodle dd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle dd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle dd10"><use href="#compass"></use></svg>
+                        <svg class="doodle dd11"><use href="#earth"></use></svg>
+                        <svg class="doodle dd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle dd13"><use href="#flower"></use></svg>
+                        <svg class="doodle dd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle dd15"><use href="#heart"></use></svg>
+                        <svg class="doodle dd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle dd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle dd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle dd19"><use href="#moon"></use></svg>
+                        <svg class="doodle dd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle dd21"><use href="#music"></use></svg>
+                        <svg class="doodle dd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle dd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle dd24"><use href="#phone"></use></svg>
+                        <svg class="doodle dd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle dd26"><use href="#plane"></use></svg>
+                        <svg class="doodle dd27"><use href="#road"></use></svg>
+                        <svg class="doodle dd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle dd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle dd30"><use href="#sun"></use></svg>
+                        <svg class="doodle dd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle dd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle dd33"><use href="#utensils"></use></svg>
+                    </div>    
+
                 <h2> DAY 2 <span class="D2C"> Iskele </span> </h2>
 
                 <section class="D2carousel">
@@ -463,6 +1068,43 @@
             </section>
 
             <section class="D2card">
+                    <div class="d1card-doodles">    
+                        <svg class="doodle dcd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle dcd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle dcd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle dcd4"><use href="#car"></use></svg>
+                        <svg class="doodle dcd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle dcd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle dcd7"><use href="#clock"></use></svg>
+                        <svg class="doodle dcd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle dcd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle dcd10"><use href="#compass"></use></svg>
+                        <svg class="doodle dcd11"><use href="#earth"></use></svg>
+                        <svg class="doodle dcd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle dcd13"><use href="#flower"></use></svg>
+                        <svg class="doodle dcd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle dcd15"><use href="#heart"></use></svg>
+                        <svg class="doodle dcd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle dcd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle dcd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle dcd19"><use href="#moon"></use></svg>
+                        <svg class="doodle dcd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle dcd21"><use href="#music"></use></svg>
+                        <svg class="doodle dcd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle dcd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle dcd24"><use href="#phone"></use></svg>
+                        <svg class="doodle dcd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle dcd26"><use href="#plane"></use></svg>
+                        <svg class="doodle dcd27"><use href="#road"></use></svg>
+                        <svg class="doodle dcd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle dcd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle dcd30"><use href="#sun"></use></svg>
+                        <svg class="doodle dcd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle dcd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle dcd33"><use href="#utensils"></use></svg>
+                    </div>
+
+
                 <div class="D2cards">
                     <div class="D2C1">
                         <h2 class="D2C1-T">Travel Pace</h2>
@@ -476,6 +1118,43 @@
             </section>
 
             <section class="D2discp">
+                    <div class="d1discp-doodles">    
+                        <svg class="doodle ddd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle ddd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle ddd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle ddd4"><use href="#car"></use></svg>
+                        <svg class="doodle ddd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle ddd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle ddd7"><use href="#clock"></use></svg>
+                        <svg class="doodle ddd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle ddd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle ddd10"><use href="#compass"></use></svg>
+                        <svg class="doodle ddd11"><use href="#earth"></use></svg>
+                        <svg class="doodle ddd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle ddd13"><use href="#flower"></use></svg>
+                        <svg class="doodle ddd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle ddd15"><use href="#heart"></use></svg>
+                        <svg class="doodle ddd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle ddd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle ddd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle ddd19"><use href="#moon"></use></svg>
+                        <svg class="doodle ddd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle ddd21"><use href="#music"></use></svg>
+                        <svg class="doodle ddd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle ddd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle ddd24"><use href="#phone"></use></svg>
+                        <svg class="doodle ddd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle ddd26"><use href="#plane"></use></svg>
+                        <svg class="doodle ddd27"><use href="#road"></use></svg>
+                        <svg class="doodle ddd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle ddd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle ddd30"><use href="#sun"></use></svg>
+                        <svg class="doodle ddd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle ddd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle ddd33"><use href="#utensils"></use></svg>
+                    </div>
+
+
                 <p class="D2disc">On this day, you will drive from Lefke to Iskele. Your first priority will probably be to eat something since
                     it is a long drive. For this we recommend the eye watering design of food and theme of the very famous Zagidas cafe.
                     Afterwards a stroll at the beach. Lunch, then to the sites we go.
@@ -484,6 +1163,42 @@
             </section>
 
             <section class="D2R">
+                    <div class="d1r-doodles">    
+                        <svg class="doodle d1rd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1rd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1rd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1rd4"><use href="#car"></use></svg>
+                        <svg class="doodle d1rd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1rd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1rd7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1rd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1rd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1rd10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1rd11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1rd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1rd13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1rd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1rd15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1rd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1rd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1rd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1rd19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1rd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1rd21"><use href="#music"></use></svg>
+                        <svg class="doodle d1rd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1rd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1rd24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1rd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1rd26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1rd27"><use href="#road"></use></svg>
+                        <svg class="doodle d1rd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1rd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1rd30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1rd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1rd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1rd33"><use href="#utensils"></use></svg>
+                    </div>
+
                 <h1 class="D2rt">Recommended Route</h1>
 
                 <div class="D2-C1">
@@ -631,7 +1346,7 @@
                                 <h3> Kaplica On A Beach</h3>
                                 <div class="D2RC5-icons">
                                     <div class="D2RC5-icon1">
-                                        <i class="fa-solid fa-man-swimming"></i>
+                                        <i class="fa-solid fa-person-swimming"></i>
                                     </div>
                                     <div class="D2RC5-icon2">
                                         <i class="fa-solid fa-clock"></i>
@@ -714,6 +1429,42 @@
             </section>
 
             <section class="D2-Map">
+                    <div class="d1-map-doodles">    
+                        <svg class="doodle d1md1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1md2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1md3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1md4"><use href="#car"></use></svg>
+                        <svg class="doodle d1md5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1md6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1md7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1md8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1md9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1md10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1md11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1md12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1md13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1md14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1md15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1md16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1md17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1md18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1md19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1md20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1md21"><use href="#music"></use></svg>
+                        <svg class="doodle d1md22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1md23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1md24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1md25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1md26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1md27"><use href="#road"></use></svg>
+                        <svg class="doodle d1md28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1md29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1md30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1md31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1md32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1md33"><use href="#utensils"></use></svg>
+                    </div>
+
                 <h2 class="D2-Map-Title1">Drive and Discover Map</h2>
                 <h2 class="D2-Map-Title2">You can explore the Map here.</h2>
                 <div class="D2-Map-Card">
@@ -736,24 +1487,97 @@
                 <hr>
             </section>
 
-            <section class="D2-Recomendations">
-                <h1 class="D2-Recommendations1">Recommended Hotels</h1>
+            <section class="D2-Recommendations">
+                    <div class="rec-doodles">    
+                        <svg class="doodle recd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle recd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle recd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle recd4"><use href="#car"></use></svg>
+                        <svg class="doodle recd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle recd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle recd7"><use href="#clock"></use></svg>
+                        <svg class="doodle recd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle recd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle recd10"><use href="#compass"></use></svg>
+                        <svg class="doodle recd11"><use href="#earth"></use></svg>
+                        <svg class="doodle recd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle recd13"><use href="#flower"></use></svg>
+                        <svg class="doodle recd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle recd15"><use href="#heart"></use></svg>
+                        <svg class="doodle recd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle recd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle recd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle recd19"><use href="#moon"></use></svg>
+                        <svg class="doodle recd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle recd21"><use href="#music"></use></svg>
+                        <svg class="doodle recd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle recd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle recd24"><use href="#phone"></use></svg>
+                        <svg class="doodle recd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle recd26"><use href="#plane"></use></svg>
+                        <svg class="doodle recd27"><use href="#road"></use></svg>
+                        <svg class="doodle recd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle recd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle recd30"><use href="#sun"></use></svg>
+                        <svg class="doodle recd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle recd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle recd33"><use href="#utensils"></use></svg>
+                    </div>
+
+                
                 <div class="D2-R1-disc">
+                    <h1 class="D2-Recommendations1">Recommended Hotels</h1>
                     <img class="D2-R1-img" src="images/Thearkinhotel.jpg" alt="The Arkin Hotel1">
                     <p>The Arkin is a 5 star resort. One of the best hotels in Iskele to stay at. The prices in comparison to other hotels are reasonable and the staff is amazing. Making your trip a trip to remember and book your reservation at the Arkin by clicking the link below.</p>
                     <a class="D2-R1-link" href="https://www.thearkiniskele.com/"> Book hotel <i class="fa-solid fa-bed"></i></a>
                 </div>
                 <hr>
 
-                <h1 class="D2-Recommendations2">Recommended Resturaunts</h1>
                 <div class="D2-R2-disc">
+                    <h1 class="D2-Recommendations2">Recommended Resturaunts</h1>
                     <img class="D2-R2-img" src="images/Kantararestaurant.jpg" alt="Resturaunt">
                     <p>Try some local Turkish Cuisine at the Kantara Restaurant. The nearest place to fullfill your growling stomaches after taking in the beautiful sites of the Kantara castle and exploring it's history. To book your reservation call the number of the restaurant @ +905338884458</p>
                 </div>
+            
             </section>
-        </section>
 
             <section class="D2-tips">
+                <div class="d1-tips-doodles">    
+                        <svg class="doodle d1td1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1td2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1td3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1td4"><use href="#car"></use></svg>
+                        <svg class="doodle d1td5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1td6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1td7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1td8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1td9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1td10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1td11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1td12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1td13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1td14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1td15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1td16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1td17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1td18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1td19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1td20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1td21"><use href="#music"></use></svg>
+                        <svg class="doodle d1td22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1td23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1td24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1td25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1td26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1td27"><use href="#road"></use></svg>
+                        <svg class="doodle d1td28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1td29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1td30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1td31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1td32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1td33"><use href="#utensils"></use></svg>
+                    </div>
+
                 <h1 class="D2-tips-T"> Expert Tips for the Day</h1>
                 <div class="D2Tips-container">
                     <div class="D2Tips-card1">
@@ -786,7 +1610,63 @@
 
 
         <section id="DAY 3">
+                                <div class="day1-doodles">    
+                        <svg class="doodle d1d1"><use href="#badge-turkish-lira"></use></svg><svg class="doodle d1d2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1d3"><use href="#binoculars"></use></svg><svg class="doodle d1d4"><use href="#car"></use></svg>
+                        <svg class="doodle d1d5"><use href="#caravan"></use></svg><svg class="doodle d1d6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1d7"><use href="#clock"></use></svg><svg class="doodle d1d8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1d9"><use href="#coffee"></use></svg><svg class="doodle d1d10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1d11"><use href="#earth"></use></svg><svg class="doodle d1d12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1d13"><use href="#flower"></use></svg><svg class="doodle d1d14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1d15"><use href="#heart"></use></svg><svg class="doodle d1d16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1d17"><use href="#map-pinned"></use></svg><svg class="doodle d1d18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1d19"><use href="#moon"></use></svg><svg class="doodle d1d20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1d21"><use href="#music"></use></svg><svg class="doodle d1d22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1d23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1d24"><use href="#phone"></use></svg><svg class="doodle d1d25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1d26"><use href="#plane"></use></svg><svg class="doodle d1d27"><use href="#road"></use></svg>
+                        <svg class="doodle d1d28"><use href="#shopping-cart"></use></svg><svg class="doodle d1d29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1d30"><use href="#sun"></use></svg><svg class="doodle d1d31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1d32"><use href="#tree-palm"></use></svg><svg class="doodle d1d33"><use href="#utensils"></use></svg>
+
+                    </div>
                     <section class="D3">
+                    <div class="d1-doodles">    
+                        <svg class="doodle dd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle dd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle dd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle dd4"><use href="#car"></use></svg>
+                        <svg class="doodle dd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle dd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle dd7"><use href="#clock"></use></svg>
+                        <svg class="doodle dd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle dd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle dd10"><use href="#compass"></use></svg>
+                        <svg class="doodle dd11"><use href="#earth"></use></svg>
+                        <svg class="doodle dd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle dd13"><use href="#flower"></use></svg>
+                        <svg class="doodle dd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle dd15"><use href="#heart"></use></svg>
+                        <svg class="doodle dd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle dd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle dd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle dd19"><use href="#moon"></use></svg>
+                        <svg class="doodle dd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle dd21"><use href="#music"></use></svg>
+                        <svg class="doodle dd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle dd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle dd24"><use href="#phone"></use></svg>
+                        <svg class="doodle dd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle dd26"><use href="#plane"></use></svg>
+                        <svg class="doodle dd27"><use href="#road"></use></svg>
+                        <svg class="doodle dd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle dd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle dd30"><use href="#sun"></use></svg>
+                        <svg class="doodle dd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle dd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle dd33"><use href="#utensils"></use></svg>
+                    </div>    
+
                         <h2> DAY 3 <span class="D3C"> DipKarpaz </span> </h2>
 
                         <section class="D3carousel">
@@ -807,6 +1687,43 @@
                     </section>
 
                     <section class="D3card">
+                    <div class="d1card-doodles">    
+                        <svg class="doodle dcd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle dcd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle dcd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle dcd4"><use href="#car"></use></svg>
+                        <svg class="doodle dcd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle dcd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle dcd7"><use href="#clock"></use></svg>
+                        <svg class="doodle dcd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle dcd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle dcd10"><use href="#compass"></use></svg>
+                        <svg class="doodle dcd11"><use href="#earth"></use></svg>
+                        <svg class="doodle dcd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle dcd13"><use href="#flower"></use></svg>
+                        <svg class="doodle dcd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle dcd15"><use href="#heart"></use></svg>
+                        <svg class="doodle dcd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle dcd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle dcd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle dcd19"><use href="#moon"></use></svg>
+                        <svg class="doodle dcd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle dcd21"><use href="#music"></use></svg>
+                        <svg class="doodle dcd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle dcd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle dcd24"><use href="#phone"></use></svg>
+                        <svg class="doodle dcd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle dcd26"><use href="#plane"></use></svg>
+                        <svg class="doodle dcd27"><use href="#road"></use></svg>
+                        <svg class="doodle dcd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle dcd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle dcd30"><use href="#sun"></use></svg>
+                        <svg class="doodle dcd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle dcd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle dcd33"><use href="#utensils"></use></svg>
+                    </div>
+
+
                         <div class="D3cards">
                             <div class="D3C1">
                                 <h2 class="D3C1-T">Travel Pace</h2>
@@ -820,6 +1737,42 @@
                     </section>
 
                     <section class="D3discp">
+                    <div class="d1discp-doodles">    
+                        <svg class="doodle ddd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle ddd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle ddd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle ddd4"><use href="#car"></use></svg>
+                        <svg class="doodle ddd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle ddd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle ddd7"><use href="#clock"></use></svg>
+                        <svg class="doodle ddd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle ddd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle ddd10"><use href="#compass"></use></svg>
+                        <svg class="doodle ddd11"><use href="#earth"></use></svg>
+                        <svg class="doodle ddd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle ddd13"><use href="#flower"></use></svg>
+                        <svg class="doodle ddd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle ddd15"><use href="#heart"></use></svg>
+                        <svg class="doodle ddd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle ddd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle ddd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle ddd19"><use href="#moon"></use></svg>
+                        <svg class="doodle ddd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle ddd21"><use href="#music"></use></svg>
+                        <svg class="doodle ddd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle ddd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle ddd24"><use href="#phone"></use></svg>
+                        <svg class="doodle ddd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle ddd26"><use href="#plane"></use></svg>
+                        <svg class="doodle ddd27"><use href="#road"></use></svg>
+                        <svg class="doodle ddd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle ddd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle ddd30"><use href="#sun"></use></svg>
+                        <svg class="doodle ddd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle ddd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle ddd33"><use href="#utensils"></use></svg>
+                    </div>
+
                         <p class="D3disc">On this day, you will drive from Iskele to Dipkarpaz. The main attraction of this entire tour.
                             This is what North Cyprus is most proud of. The sceneic views. The never ending beaches. The small Islands at the  very end.
                             The famous End point of the North side will make you feel as if you are at the edge of the world.
@@ -828,6 +1781,42 @@
                     </section>
 
                     <section class="D3R">
+                    <div class="d1r-doodles">    
+                        <svg class="doodle d1rd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1rd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1rd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1rd4"><use href="#car"></use></svg>
+                        <svg class="doodle d1rd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1rd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1rd7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1rd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1rd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1rd10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1rd11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1rd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1rd13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1rd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1rd15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1rd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1rd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1rd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1rd19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1rd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1rd21"><use href="#music"></use></svg>
+                        <svg class="doodle d1rd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1rd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1rd24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1rd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1rd26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1rd27"><use href="#road"></use></svg>
+                        <svg class="doodle d1rd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1rd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1rd30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1rd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1rd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1rd33"><use href="#utensils"></use></svg>
+                    </div>
+
                         <h1 class="D3rt">Recommended Route</h1>
 
                         <div class="D3-C1">
@@ -1037,7 +2026,7 @@
                                         <h3> Big Sand Beach</h3>
                                         <div class="D3RC7-icons">
                                             <div class="D3RC7-icon1">
-                                                <i class="fa-solid fa-man-swimming"></i>
+                                                <i class="fa-solid fa-person-swimming"></i>
                                             </div>
                                             <div class="D3RC7-icon2">
                                                 <i class="fa-solid fa-clock"></i>
@@ -1126,6 +2115,42 @@
                 
                 
                 <section class="D3-Map">
+                    <div class="d1-map-doodles">    
+                        <svg class="doodle d1md1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1md2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1md3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1md4"><use href="#car"></use></svg>
+                        <svg class="doodle d1md5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1md6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1md7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1md8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1md9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1md10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1md11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1md12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1md13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1md14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1md15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1md16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1md17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1md18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1md19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1md20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1md21"><use href="#music"></use></svg>
+                        <svg class="doodle d1md22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1md23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1md24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1md25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1md26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1md27"><use href="#road"></use></svg>
+                        <svg class="doodle d1md28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1md29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1md30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1md31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1md32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1md33"><use href="#utensils"></use></svg>
+                    </div>
+
                     <h2 class="D3-Map-Title1">Drive and Discover Map</h2>
                     <h2 class="D3-Map-Title2">You can explore the Map here.</h2>
                     <div class="D3-Map-Card">
@@ -1149,17 +2174,55 @@
                     <hr>
                 </section>
 
-                <section class="D3-Recomendations">
-                    <h1 class="D3-Recommendations1">Recommended Hotels</h1>
+                <section class="D3-Recommendations">
+                    <div class="rec-doodles">    
+                        <svg class="doodle recd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle recd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle recd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle recd4"><use href="#car"></use></svg>
+                        <svg class="doodle recd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle recd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle recd7"><use href="#clock"></use></svg>
+                        <svg class="doodle recd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle recd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle recd10"><use href="#compass"></use></svg>
+                        <svg class="doodle recd11"><use href="#earth"></use></svg>
+                        <svg class="doodle recd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle recd13"><use href="#flower"></use></svg>
+                        <svg class="doodle recd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle recd15"><use href="#heart"></use></svg>
+                        <svg class="doodle recd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle recd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle recd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle recd19"><use href="#moon"></use></svg>
+                        <svg class="doodle recd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle recd21"><use href="#music"></use></svg>
+                        <svg class="doodle recd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle recd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle recd24"><use href="#phone"></use></svg>
+                        <svg class="doodle recd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle recd26"><use href="#plane"></use></svg>
+                        <svg class="doodle recd27"><use href="#road"></use></svg>
+                        <svg class="doodle recd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle recd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle recd30"><use href="#sun"></use></svg>
+                        <svg class="doodle recd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle recd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle recd33"><use href="#utensils"></use></svg>
+                    </div>
+
+
                     <div class="D3-R1-disc">
+                    <h1 class="D3-Recommendations1">Recommended Hotels</h1>
                         <img class="D3-R1-img" src="images/Thearkinhotel.jpg" alt="The Arkin Hotel">
                         <p>The Arkin is a 5 star resort. One of the best hotels in Iskele to stay at. The prices in comparison to other hotels are reasonable and the staff is amazing. Making your trip a trip to remember and book your reservation at the Arkin by clicking the link below.</p>
                         <a class="D3-R1-link" href="https://www.thearkiniskele.com/">Book hotel <i class="fa-solid fa-bed"></i></a>
                     </div>
                     <hr>
 
-                    <h1 class="D3-Recommendations2">Recommended Resturaunts</h1>
+
                     <div class="D3-R2-disc">
+                    <h1 class="D3-Recommendations2">Recommended Resturaunts</h1>
                         <img class="D3-R2-img" src="images/Nikosrestaurant.jpg" alt="Nikos Resturaunt">
                         <p>When you talk about Dipkarpaz the only restaurant closest to the end point is Nikos restaurant. Known for there medditeranian cuisine and sea food speciality we definitly think you should not miss out having a lunch here.</p>
                         <p>The restaurant does not have a resevation system. You can go at our recommended time and find seats and beautiful view easily.</p>
@@ -1167,6 +2230,42 @@
                 </section>
 
                 <section class="D3-tips">
+                    <div class="d1-tips-doodles">    
+                        <svg class="doodle d1td1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1td2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1td3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1td4"><use href="#car"></use></svg>
+                        <svg class="doodle d1td5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1td6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1td7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1td8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1td9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1td10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1td11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1td12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1td13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1td14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1td15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1td16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1td17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1td18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1td19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1td20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1td21"><use href="#music"></use></svg>
+                        <svg class="doodle d1td22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1td23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1td24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1td25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1td26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1td27"><use href="#road"></use></svg>
+                        <svg class="doodle d1td28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1td29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1td30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1td31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1td32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1td33"><use href="#utensils"></use></svg>
+                    </div>
+
                     <h1 class="D3-tips-T"> Expert Tips for the Day</h1>
                     <div class="D3Tips-container">
                         <div class="D3Tips-card1">
@@ -1196,8 +2295,64 @@
         </section>            
 
         <section id="DAY 4">
+                                <div class="day1-doodles">    
+                        <svg class="doodle d1d1"><use href="#badge-turkish-lira"></use></svg><svg class="doodle d1d2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1d3"><use href="#binoculars"></use></svg><svg class="doodle d1d4"><use href="#car"></use></svg>
+                        <svg class="doodle d1d5"><use href="#caravan"></use></svg><svg class="doodle d1d6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1d7"><use href="#clock"></use></svg><svg class="doodle d1d8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1d9"><use href="#coffee"></use></svg><svg class="doodle d1d10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1d11"><use href="#earth"></use></svg><svg class="doodle d1d12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1d13"><use href="#flower"></use></svg><svg class="doodle d1d14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1d15"><use href="#heart"></use></svg><svg class="doodle d1d16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1d17"><use href="#map-pinned"></use></svg><svg class="doodle d1d18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1d19"><use href="#moon"></use></svg><svg class="doodle d1d20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1d21"><use href="#music"></use></svg><svg class="doodle d1d22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1d23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1d24"><use href="#phone"></use></svg><svg class="doodle d1d25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1d26"><use href="#plane"></use></svg><svg class="doodle d1d27"><use href="#road"></use></svg>
+                        <svg class="doodle d1d28"><use href="#shopping-cart"></use></svg><svg class="doodle d1d29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1d30"><use href="#sun"></use></svg><svg class="doodle d1d31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1d32"><use href="#tree-palm"></use></svg><svg class="doodle d1d33"><use href="#utensils"></use></svg>
+
+                    </div>
         
                 <section class="D4">
+                    <div class="d1-doodles">    
+                        <svg class="doodle dd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle dd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle dd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle dd4"><use href="#car"></use></svg>
+                        <svg class="doodle dd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle dd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle dd7"><use href="#clock"></use></svg>
+                        <svg class="doodle dd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle dd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle dd10"><use href="#compass"></use></svg>
+                        <svg class="doodle dd11"><use href="#earth"></use></svg>
+                        <svg class="doodle dd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle dd13"><use href="#flower"></use></svg>
+                        <svg class="doodle dd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle dd15"><use href="#heart"></use></svg>
+                        <svg class="doodle dd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle dd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle dd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle dd19"><use href="#moon"></use></svg>
+                        <svg class="doodle dd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle dd21"><use href="#music"></use></svg>
+                        <svg class="doodle dd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle dd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle dd24"><use href="#phone"></use></svg>
+                        <svg class="doodle dd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle dd26"><use href="#plane"></use></svg>
+                        <svg class="doodle dd27"><use href="#road"></use></svg>
+                        <svg class="doodle dd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle dd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle dd30"><use href="#sun"></use></svg>
+                        <svg class="doodle dd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle dd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle dd33"><use href="#utensils"></use></svg>
+                    </div>    
+
                     <h2> DAY 4 <span class="D4C"> Famagusta </span> </h2>
 
                         <section class="D4carousel">
@@ -1215,6 +2370,43 @@
                 </section>
 
                 <section class ="D4card">
+                    <div class="d1card-doodles">    
+                        <svg class="doodle dcd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle dcd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle dcd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle dcd4"><use href="#car"></use></svg>
+                        <svg class="doodle dcd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle dcd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle dcd7"><use href="#clock"></use></svg>
+                        <svg class="doodle dcd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle dcd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle dcd10"><use href="#compass"></use></svg>
+                        <svg class="doodle dcd11"><use href="#earth"></use></svg>
+                        <svg class="doodle dcd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle dcd13"><use href="#flower"></use></svg>
+                        <svg class="doodle dcd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle dcd15"><use href="#heart"></use></svg>
+                        <svg class="doodle dcd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle dcd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle dcd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle dcd19"><use href="#moon"></use></svg>
+                        <svg class="doodle dcd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle dcd21"><use href="#music"></use></svg>
+                        <svg class="doodle dcd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle dcd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle dcd24"><use href="#phone"></use></svg>
+                        <svg class="doodle dcd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle dcd26"><use href="#plane"></use></svg>
+                        <svg class="doodle dcd27"><use href="#road"></use></svg>
+                        <svg class="doodle dcd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle dcd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle dcd30"><use href="#sun"></use></svg>
+                        <svg class="doodle dcd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle dcd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle dcd33"><use href="#utensils"></use></svg>
+                    </div>
+
+
                     <div class="D4cards">
                         <div class="D4C1">
                             <h2 class="D4C1-T">Travel Pace</h2>
@@ -1228,6 +2420,42 @@
                 </section>
 
                 <section class="D4discp">
+                    <div class="d1discp-doodles">    
+                        <svg class="doodle ddd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle ddd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle ddd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle ddd4"><use href="#car"></use></svg>
+                        <svg class="doodle ddd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle ddd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle ddd7"><use href="#clock"></use></svg>
+                        <svg class="doodle ddd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle ddd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle ddd10"><use href="#compass"></use></svg>
+                        <svg class="doodle ddd11"><use href="#earth"></use></svg>
+                        <svg class="doodle ddd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle ddd13"><use href="#flower"></use></svg>
+                        <svg class="doodle ddd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle ddd15"><use href="#heart"></use></svg>
+                        <svg class="doodle ddd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle ddd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle ddd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle ddd19"><use href="#moon"></use></svg>
+                        <svg class="doodle ddd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle ddd21"><use href="#music"></use></svg>
+                        <svg class="doodle ddd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle ddd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle ddd24"><use href="#phone"></use></svg>
+                        <svg class="doodle ddd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle ddd26"><use href="#plane"></use></svg>
+                        <svg class="doodle ddd27"><use href="#road"></use></svg>
+                        <svg class="doodle ddd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle ddd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle ddd30"><use href="#sun"></use></svg>
+                        <svg class="doodle ddd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle ddd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle ddd33"><use href="#utensils"></use></svg>
+                    </div>
+
                     <p class="D4disc">On this day, you will drive from Iskele to Famagusta. Enough nature now lets go see some castles and roam some streets.
                         Famagusta is the hub for city life. You will find various Malls, Bars, Cafes and much more. The streets are a maze though so be careful
                         not to get lost in the Metropolitan that Famagusta is.
@@ -1236,6 +2464,42 @@
                 </section>
 
                 <section class="D4R">
+                    <div class="d1r-doodles">    
+                        <svg class="doodle d1rd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1rd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1rd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1rd4"><use href="#car"></use></svg>
+                        <svg class="doodle d1rd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1rd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1rd7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1rd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1rd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1rd10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1rd11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1rd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1rd13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1rd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1rd15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1rd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1rd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1rd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1rd19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1rd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1rd21"><use href="#music"></use></svg>
+                        <svg class="doodle d1rd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1rd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1rd24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1rd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1rd26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1rd27"><use href="#road"></use></svg>
+                        <svg class="doodle d1rd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1rd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1rd30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1rd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1rd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1rd33"><use href="#utensils"></use></svg>
+                    </div>
+
                     <h1 class="D4rt">Recommended Route</h1>
 
                     <div class="D4-C1">
@@ -1466,6 +2730,42 @@
                 </section>
 
                 <section class="D4-tips">
+                    <div class="d1-tips-doodles">    
+                        <svg class="doodle d1td1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1td2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1td3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1td4"><use href="#car"></use></svg>
+                        <svg class="doodle d1td5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1td6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1td7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1td8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1td9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1td10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1td11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1td12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1td13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1td14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1td15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1td16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1td17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1td18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1td19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1td20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1td21"><use href="#music"></use></svg>
+                        <svg class="doodle d1td22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1td23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1td24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1td25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1td26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1td27"><use href="#road"></use></svg>
+                        <svg class="doodle d1td28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1td29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1td30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1td31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1td32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1td33"><use href="#utensils"></use></svg>
+                    </div>
+
                     <h1 class="D4-tips-T"> Expert Tips for the Day</h1>
                     <div class="D4Tips-container">
                         <div class="D4Tips-card1">
@@ -1496,6 +2796,42 @@
                     </div>
                 </section>
                 <section class="D4-Map">
+                    <div class="d1-map-doodles">    
+                        <svg class="doodle d1md1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1md2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1md3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1md4"><use href="#car"></use></svg>
+                        <svg class="doodle d1md5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1md6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1md7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1md8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1md9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1md10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1md11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1md12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1md13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1md14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1md15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1md16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1md17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1md18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1md19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1md20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1md21"><use href="#music"></use></svg>
+                        <svg class="doodle d1md22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1md23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1md24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1md25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1md26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1md27"><use href="#road"></use></svg>
+                        <svg class="doodle d1md28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1md29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1md30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1md31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1md32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1md33"><use href="#utensils"></use></svg>
+                    </div>
+
                     <h2 class="D4-Map-Title1">Drive and Discover Map</h2>
                     <h2 class="D4-Map-Title2">You can explore the Map here.</h2>
                     <div class="D4-Map-Card">
@@ -1520,24 +2856,118 @@
                     <hr>
                 </section>
 
-                <section class="D4-Recomendations">
-                    <h1 class="D4-Recommendations1">Recommended Hotels</h1>
+                <section class="D4-Recommendations">
+                    <div class="rec-doodles">    
+                        <svg class="doodle recd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle recd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle recd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle recd4"><use href="#car"></use></svg>
+                        <svg class="doodle recd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle recd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle recd7"><use href="#clock"></use></svg>
+                        <svg class="doodle recd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle recd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle recd10"><use href="#compass"></use></svg>
+                        <svg class="doodle recd11"><use href="#earth"></use></svg>
+                        <svg class="doodle recd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle recd13"><use href="#flower"></use></svg>
+                        <svg class="doodle recd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle recd15"><use href="#heart"></use></svg>
+                        <svg class="doodle recd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle recd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle recd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle recd19"><use href="#moon"></use></svg>
+                        <svg class="doodle recd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle recd21"><use href="#music"></use></svg>
+                        <svg class="doodle recd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle recd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle recd24"><use href="#phone"></use></svg>
+                        <svg class="doodle recd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle recd26"><use href="#plane"></use></svg>
+                        <svg class="doodle recd27"><use href="#road"></use></svg>
+                        <svg class="doodle recd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle recd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle recd30"><use href="#sun"></use></svg>
+                        <svg class="doodle recd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle recd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle recd33"><use href="#utensils"></use></svg>
+                    </div>
+
+
                     <div class="D4-R1-disc">
+                    <h1 class="D4-Recommendations1">Recommended Hotels</h1>
                         <img class="D4-R1-img" src="images/Concorde.jpg" alt="Concorde Hotel and Casino">
                         <p>Enjoy your stay at the Concorde Hotel and Casino. With there beautiful pools and water parks for you and the kids to enjoy the summer. And there various other ameneties like the Casino, 5 star restaurants and cafes. This will be a once in a life time experience. To book your stay at the Concorde visite their website linked below. </p>
                         <a class="D4-R1-link" href="https://concordehotels.com/en/otels/concorde-aria-hotel">Book hotel <i class="fa-solid fa-bed"></i></a>
                     </div>
                     <hr>
 
-                    <h1 class="D4-Recommendations2">Recommended Resturaunts</h1>
+
                     <div class="D4-R2-disc">
+                    <h1 class="D4-Recommendations2">Recommended Resturaunts</h1>
                         <img class="D4-R2-img" src="images/dreamsgardentuver.jpg" alt="Dreams Garden Tuver">
                         <p>Try lunch at the Dreams Garden Tuver. Book your reservation now by calling +905428511481.</p>
                     </div>
                 </section>  
         </section>
         <section id="DAY 5">
+                    <div class="day1-doodles">    
+                        <svg class="doodle d1d1"><use href="#badge-turkish-lira"></use></svg><svg class="doodle d1d2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1d3"><use href="#binoculars"></use></svg><svg class="doodle d1d4"><use href="#car"></use></svg>
+                        <svg class="doodle d1d5"><use href="#caravan"></use></svg><svg class="doodle d1d6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1d7"><use href="#clock"></use></svg><svg class="doodle d1d8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1d9"><use href="#coffee"></use></svg><svg class="doodle d1d10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1d11"><use href="#earth"></use></svg><svg class="doodle d1d12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1d13"><use href="#flower"></use></svg><svg class="doodle d1d14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1d15"><use href="#heart"></use></svg><svg class="doodle d1d16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1d17"><use href="#map-pinned"></use></svg><svg class="doodle d1d18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1d19"><use href="#moon"></use></svg><svg class="doodle d1d20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1d21"><use href="#music"></use></svg><svg class="doodle d1d22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1d23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1d24"><use href="#phone"></use></svg><svg class="doodle d1d25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1d26"><use href="#plane"></use></svg><svg class="doodle d1d27"><use href="#road"></use></svg>
+                        <svg class="doodle d1d28"><use href="#shopping-cart"></use></svg><svg class="doodle d1d29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1d30"><use href="#sun"></use></svg><svg class="doodle d1d31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1d32"><use href="#tree-palm"></use></svg><svg class="doodle d1d33"><use href="#utensils"></use></svg>
+
+                    </div>
             <section class="D5">
+                    <div class="d1-doodles">    
+                        <svg class="doodle dd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle dd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle dd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle dd4"><use href="#car"></use></svg>
+                        <svg class="doodle dd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle dd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle dd7"><use href="#clock"></use></svg>
+                        <svg class="doodle dd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle dd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle dd10"><use href="#compass"></use></svg>
+                        <svg class="doodle dd11"><use href="#earth"></use></svg>
+                        <svg class="doodle dd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle dd13"><use href="#flower"></use></svg>
+                        <svg class="doodle dd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle dd15"><use href="#heart"></use></svg>
+                        <svg class="doodle dd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle dd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle dd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle dd19"><use href="#moon"></use></svg>
+                        <svg class="doodle dd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle dd21"><use href="#music"></use></svg>
+                        <svg class="doodle dd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle dd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle dd24"><use href="#phone"></use></svg>
+                        <svg class="doodle dd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle dd26"><use href="#plane"></use></svg>
+                        <svg class="doodle dd27"><use href="#road"></use></svg>
+                        <svg class="doodle dd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle dd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle dd30"><use href="#sun"></use></svg>
+                        <svg class="doodle dd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle dd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle dd33"><use href="#utensils"></use></svg>
+                    </div>    
+
             <h2> DAY 5 <span class="D5C"> Girne </span> </h2>
 
             <section class="D5carousel">
@@ -1559,6 +2989,43 @@
             </section>
 
             <section class="D5card">
+                    <div class="d1card-doodles">    
+                        <svg class="doodle dcd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle dcd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle dcd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle dcd4"><use href="#car"></use></svg>
+                        <svg class="doodle dcd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle dcd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle dcd7"><use href="#clock"></use></svg>
+                        <svg class="doodle dcd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle dcd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle dcd10"><use href="#compass"></use></svg>
+                        <svg class="doodle dcd11"><use href="#earth"></use></svg>
+                        <svg class="doodle dcd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle dcd13"><use href="#flower"></use></svg>
+                        <svg class="doodle dcd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle dcd15"><use href="#heart"></use></svg>
+                        <svg class="doodle dcd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle dcd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle dcd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle dcd19"><use href="#moon"></use></svg>
+                        <svg class="doodle dcd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle dcd21"><use href="#music"></use></svg>
+                        <svg class="doodle dcd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle dcd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle dcd24"><use href="#phone"></use></svg>
+                        <svg class="doodle dcd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle dcd26"><use href="#plane"></use></svg>
+                        <svg class="doodle dcd27"><use href="#road"></use></svg>
+                        <svg class="doodle dcd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle dcd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle dcd30"><use href="#sun"></use></svg>
+                        <svg class="doodle dcd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle dcd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle dcd33"><use href="#utensils"></use></svg>
+                    </div>
+
+
             <div class="D5cards">
                 <div class="D5C1">
                 <h2 class="D5C1-T">Travel Pace</h2>
@@ -1572,6 +3039,42 @@
             </section>
 
             <section class="D5discp">
+                    <div class="d1discp-doodles">    
+                        <svg class="doodle ddd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle ddd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle ddd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle ddd4"><use href="#car"></use></svg>
+                        <svg class="doodle ddd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle ddd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle ddd7"><use href="#clock"></use></svg>
+                        <svg class="doodle ddd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle ddd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle ddd10"><use href="#compass"></use></svg>
+                        <svg class="doodle ddd11"><use href="#earth"></use></svg>
+                        <svg class="doodle ddd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle ddd13"><use href="#flower"></use></svg>
+                        <svg class="doodle ddd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle ddd15"><use href="#heart"></use></svg>
+                        <svg class="doodle ddd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle ddd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle ddd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle ddd19"><use href="#moon"></use></svg>
+                        <svg class="doodle ddd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle ddd21"><use href="#music"></use></svg>
+                        <svg class="doodle ddd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle ddd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle ddd24"><use href="#phone"></use></svg>
+                        <svg class="doodle ddd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle ddd26"><use href="#plane"></use></svg>
+                        <svg class="doodle ddd27"><use href="#road"></use></svg>
+                        <svg class="doodle ddd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle ddd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle ddd30"><use href="#sun"></use></svg>
+                        <svg class="doodle ddd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle ddd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle ddd33"><use href="#utensils"></use></svg>
+                    </div>
+
             <p class="D5disc">
                 On this day, you will travel through more scenic stops and local highlights.
                 Expect short transfers, relaxed viewing times, and plenty of opportunities for
@@ -1581,6 +3084,42 @@
             </section>
 
             <section class="D5R">
+                    <div class="d1r-doodles">    
+                        <svg class="doodle d1rd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1rd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1rd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1rd4"><use href="#car"></use></svg>
+                        <svg class="doodle d1rd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1rd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1rd7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1rd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1rd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1rd10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1rd11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1rd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1rd13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1rd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1rd15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1rd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1rd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1rd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1rd19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1rd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1rd21"><use href="#music"></use></svg>
+                        <svg class="doodle d1rd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1rd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1rd24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1rd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1rd26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1rd27"><use href="#road"></use></svg>
+                        <svg class="doodle d1rd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1rd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1rd30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1rd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1rd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1rd33"><use href="#utensils"></use></svg>
+                    </div>
+
             <h1 class="D5rt">Recommended Route</h1>
 
             <div class="D5-C1">
@@ -1795,6 +3334,42 @@
 
 
             <section class="D5-Map">
+                    <div class="d1-map-doodles">    
+                        <svg class="doodle d1md1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1md2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1md3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1md4"><use href="#car"></use></svg>
+                        <svg class="doodle d1md5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1md6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1md7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1md8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1md9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1md10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1md11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1md12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1md13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1md14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1md15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1md16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1md17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1md18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1md19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1md20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1md21"><use href="#music"></use></svg>
+                        <svg class="doodle d1md22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1md23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1md24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1md25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1md26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1md27"><use href="#road"></use></svg>
+                        <svg class="doodle d1md28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1md29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1md30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1md31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1md32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1md33"><use href="#utensils"></use></svg>
+                    </div>
+
             <h2 class="D5-Map-Title1">Drive and Discover Map</h2>
             <h2 class="D5-Map-Title2">You can explore the Map here.</h2>
             <div class="D5-Map-Card">
@@ -1815,16 +3390,52 @@
             </section>
 
             <section class="D5-Recommendations">
-            <h1 class="D5-Recommendations1">Recommended Hotels</h1>
+                    <div class="rec-doodles">    
+                        <svg class="doodle recd1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle recd2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle recd3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle recd4"><use href="#car"></use></svg>
+                        <svg class="doodle recd5"><use href="#caravan"></use></svg>
+                        <svg class="doodle recd6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle recd7"><use href="#clock"></use></svg>
+                        <svg class="doodle recd8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle recd9"><use href="#coffee"></use></svg>
+                        <svg class="doodle recd10"><use href="#compass"></use></svg>
+                        <svg class="doodle recd11"><use href="#earth"></use></svg>
+                        <svg class="doodle recd12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle recd13"><use href="#flower"></use></svg>
+                        <svg class="doodle recd14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle recd15"><use href="#heart"></use></svg>
+                        <svg class="doodle recd16"><use href="#leaf"></use></svg>
+                        <svg class="doodle recd17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle recd18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle recd19"><use href="#moon"></use></svg>
+                        <svg class="doodle recd20"><use href="#mountain"></use></svg>
+                        <svg class="doodle recd21"><use href="#music"></use></svg>
+                        <svg class="doodle recd22"><use href="#navigation"></use></svg>
+                        <svg class="doodle recd23"><use href="#parasol"></use></svg>
+                        <svg class="doodle recd24"><use href="#phone"></use></svg>
+                        <svg class="doodle recd25"><use href="#pizza"></use></svg>
+                        <svg class="doodle recd26"><use href="#plane"></use></svg>
+                        <svg class="doodle recd27"><use href="#road"></use></svg>
+                        <svg class="doodle recd28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle recd29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle recd30"><use href="#sun"></use></svg>
+                        <svg class="doodle recd31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle recd32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle recd33"><use href="#utensils"></use></svg>
+                    </div>
+
             <div class="D5-R1-disc">
+            <h1 class="D5-Recommendations1">Recommended Hotels</h1>
                 <img class="D5-R1-img" src="images/Concorde.jpg" alt="Concorde">
                 <p>Enjoy your stay at the Concorde Hotel and Casino. With there beautiful pools and water parks for you and the kids to enjoy the summer. And there various other ameneties like the Casino, 5 star restaurants and cafes. This will be a once in a life time experience. To book your stay at the Concorde visite their website linked below.</p>
                 <a class="D5-R1-link" href="https://concordehotels.com/en/otels/concorde-aria-hotel">Book hotel <i class="fa-solid fa-bed"></i></a>
             </div>
             <hr>
 
-            <h1 class="D5-Recommendations2">Recommended Restaurants</h1>
             <div class="D5-R2-disc">
+            <h1 class="D5-Recommendations2">Recommended Restaurants</h1>
                 <img class="D5-R2-img" src="images/beyazev.jpg" alt="Beyaz Ev Restaurant">
                 <p>Have a lunch while enjoying the sceneic view of Girne at the Beyaz Ev restaurant in the Heart of Girne Moutains.</p>
 
@@ -1832,6 +3443,42 @@
             </section>
 
             <section class="D5-tips">
+                <div class="d1-tips-doodles">    
+                        <svg class="doodle d1td1"><use href="#badge-turkish-lira"></use></svg>
+                        <svg class="doodle d1td2"><use href="#bed-single"></use></svg>
+                        <svg class="doodle d1td3"><use href="#binoculars"></use></svg>
+                        <svg class="doodle d1td4"><use href="#car"></use></svg>
+                        <svg class="doodle d1td5"><use href="#caravan"></use></svg>
+                        <svg class="doodle d1td6"><use href="#clapperboard"></use></svg>
+                        <svg class="doodle d1td7"><use href="#clock"></use></svg>
+                        <svg class="doodle d1td8"><use href="#cloudy"></use></svg>
+                        <svg class="doodle d1td9"><use href="#coffee"></use></svg>
+                        <svg class="doodle d1td10"><use href="#compass"></use></svg>
+                        <svg class="doodle d1td11"><use href="#earth"></use></svg>
+                        <svg class="doodle d1td12"><use href="#flame-kindling"></use></svg>
+                        <svg class="doodle d1td13"><use href="#flower"></use></svg>
+                        <svg class="doodle d1td14"><use href="#gamepad-2"></use></svg>
+                        <svg class="doodle d1td15"><use href="#heart"></use></svg>
+                        <svg class="doodle d1td16"><use href="#leaf"></use></svg>
+                        <svg class="doodle d1td17"><use href="#map-pinned"></use></svg>
+                        <svg class="doodle d1td18"><use href="#message-circle"></use></svg>
+                        <svg class="doodle d1td19"><use href="#moon"></use></svg>
+                        <svg class="doodle d1td20"><use href="#mountain"></use></svg>
+                        <svg class="doodle d1td21"><use href="#music"></use></svg>
+                        <svg class="doodle d1td22"><use href="#navigation"></use></svg>
+                        <svg class="doodle d1td23"><use href="#parasol"></use></svg>
+                        <svg class="doodle d1td24"><use href="#phone"></use></svg>
+                        <svg class="doodle d1td25"><use href="#pizza"></use></svg>
+                        <svg class="doodle d1td26"><use href="#plane"></use></svg>
+                        <svg class="doodle d1td27"><use href="#road"></use></svg>
+                        <svg class="doodle d1td28"><use href="#shopping-cart"></use></svg>
+                        <svg class="doodle d1td29"><use href="#sparkles"></use></svg>
+                        <svg class="doodle d1td30"><use href="#sun"></use></svg>
+                        <svg class="doodle d1td31"><use href="#tree-deciduous"></use></svg>
+                        <svg class="doodle d1td32"><use href="#tree-palm"></use></svg>
+                        <svg class="doodle d1td33"><use href="#utensils"></use></svg>
+                    </div>
+
             <h1 class="D5-tips-T"> Expert Tips for the Day</h1>
             <div class="D5Tips-container">
                 <div class="D5Tips-card1">
@@ -1850,7 +3497,124 @@
             </section>            
 
         </section>
+        <section id="contact" class="contact">
 
+            <div class="contact-container">
+
+                <div class="contact-heading">
+
+                    <span class="contact-subtitle">
+                        Contact Us
+                    </span>
+
+                    <h2 class="contact-title">
+                        Hope to hear from you soon.
+                    </h2>
+
+                    <p class="contact-description">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Quisquam, quod.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-info">
+
+                    <div class="info-card">
+
+                        <div class="info-icon">
+                            <!-- Icon -->
+                        </div>
+
+                        <p class="info-label">Phone</p>
+
+                        <p class="info-value">
+                            +90 555 555 5555
+                        </p>
+
+                    </div>
+
+                    <div class="info-card">
+
+                        <div class="info-icon">
+                            <!-- Icon -->
+                        </div>
+
+                        <p class="info-label">Email</p>
+
+                        <p class="info-value">
+                            info@example.com
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-form">
+
+                    <h3>
+                        Send us a message
+                    </h3>
+
+                    <form>
+
+                        <div class="input-row">
+
+                            <div class="input-group">
+
+                                <label>Name</label>
+
+                                <input
+                                    type="text"
+                                    placeholder="Your Name">
+
+                            </div>
+
+                            <div class="input-group">
+
+                                <label>Email</label>
+
+                                <input
+                                    type="email"
+                                    placeholder="your@email.com">
+
+                            </div>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label>Subject</label>
+
+                            <input
+                                type="text"
+                                placeholder="What is this about?">
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label>Message</label>
+
+                            <textarea
+                                rows="5"
+                                placeholder="Tell us your message..."></textarea>
+
+                        </div>
+
+                        <button type="submit">
+                            Send Message
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
 
 
              
@@ -1882,5 +3646,4 @@
         </script>
     </body>
 </html>
-
 
