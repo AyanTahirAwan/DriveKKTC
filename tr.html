@@ -6,7 +6,7 @@
         <meta name="viewport" content="width=device-width"/>
         <title> Rota Rehberi</title>
         <meta name="description" content="Kıbrıs'ı keşfedin: 5 gün boyunca Lefke, İskele, Dipkarpaz, Gazimağusa ve Girne rotanız."/>
-        <link rel="stylesheet" href="page.css">
+        <link rel="stylesheet" href="index.css">
         <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     </head>
@@ -3605,14 +3605,14 @@
                 const lang = params.get('lang');
 
                 if (lang === 'en') {
-                    window.location.href = 'route.html?lang=en';
+                    window.location.href = 'index.html?lang=en';
                     return;
                 }
 
                 const btn = document.getElementById('langSwitch');
                 if (btn) {
                     btn.addEventListener('click', function () {
-                        window.location.href = 'route.html?lang=en';
+                        window.location.href = 'index.html?lang=en';
                     });
                 }
             })();
