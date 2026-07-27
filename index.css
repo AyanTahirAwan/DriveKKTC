@@ -343,7 +343,8 @@ button:hover{
     color:azure;
     padding: 10px;
     border-radius: 20px;
-        z-index: 1;
+    position: relative; /* ensures z-index works — doodles stay behind text */
+    z-index: 1;
 }
 
 .overview-content h1{
@@ -354,7 +355,8 @@ button:hover{
     margin-bottom: 10%;
     margin-left: 1%;
     margin-right: 10%;
-        z-index: 1;
+    position: relative; /* ensures z-index works — doodles stay behind text */
+    z-index: 1;
 }
 
 .carousel{
@@ -427,7 +429,8 @@ button:hover{
     align-items: flex-start;
     margin-top: 1px;            
     padding-left: 40px; 
-    background-color: #e4f1ed;
+    background-color: transparent;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;         
 }
 
@@ -441,7 +444,8 @@ button:hover{
     border: none;
     border-radius: 10px;
     cursor: pointer;
-        z-index: 1;         
+    position: relative; /* ensures z-index works — doodles stay behind */
+    z-index: 1;         
 
 }
 .explaination {
@@ -449,7 +453,8 @@ button:hover{
     color: rgb(81, 89, 94);
     font-size: 25px;
     padding: 30px 40px;
-    background-color: #e4f1ed;
+    background-color: transparent;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;         
 
 }
@@ -528,7 +533,7 @@ button:hover{
 .D3C,
 .D4C,
 .D5C {
-    background-color: #e4f1ed;
+    background-color: transparent;
     font:bold;
     color:#045d32;
     font-size: 28px;
@@ -536,6 +541,7 @@ button:hover{
     margin-bottom: 1%;
     margin-left: 2%;
     margin-right: 10%;
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 
@@ -609,7 +615,8 @@ button:hover{
     justify-content: flex-start;
     align-items: flex-start;
     padding: 15px;
-    background-color:#e4f1ed;
+    background-color: transparent;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -623,6 +630,7 @@ button:hover{
     border: none;
     border-radius: 100px;
     margin: 30px;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -634,6 +642,7 @@ button:hover{
     font-size:25px;
     font-family:'Times New Roman', Times, serif;
     color:white;
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 
@@ -645,6 +654,7 @@ button:hover{
         font-size: 15px;
         font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
         color:white;
+        position: relative; /* ensures z-index works — doodles stay behind text */
         z-index: 1;
 }
 
@@ -657,7 +667,8 @@ button:hover{
     color: rgb(81, 89, 94);
     font-size: 25px;
     padding: 30px 40px;
-    background-color:#e4f1ed;
+    background-color:transparent;
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 
@@ -681,7 +692,8 @@ button:hover{
 .D5R h2{
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     padding: 15px 30px;
-    background-color: #e4f1ed;
+    background-color: transparent;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -691,6 +703,7 @@ button:hover{
     padding-left: 15px;
     font-family: sans-serif;
     background-color: #9ae6c1;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -705,6 +718,7 @@ button:hover{
     background-color: #9ae6c1;
     padding-bottom: 20px;
     padding-top: 20px;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }   
 
@@ -720,6 +734,7 @@ button:hover{
     display: grid;
     justify-content:flex-start;
     align-content: flex-start;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -732,6 +747,7 @@ button:hover{
     justify-content:flex-start;
     align-content: flex-start;
     font-size: 20px;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -744,7 +760,8 @@ button:hover{
     padding-left:55px;
     justify-content: flex-start;
     align-items: flex-start;
-        z-index: 1;
+    position: relative; /* ensures z-index works — doodles stay behind */
+    z-index: 1;
 }
 
 /* the vertical line under the dot icon */
@@ -759,6 +776,7 @@ button:hover{
     width: 2px;
     height: 150px;
     background-color: black;
+    position: relative; /* ensures z-index works — doodles stay behind */    
     z-index: 1;    
 }
 
@@ -771,6 +789,7 @@ button:hover{
     display:flex;
     flex-direction:column;
     align-items:flex-start;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -788,34 +807,21 @@ button:hover{
     border-radius: 0%;
     background-blend-mode: luminosity;
     background-color: #e4f1ed;
-        height: 140px;
+height: 140px;
         z-index: 1;
 }
 
+
 .d1c1-img,.d1c2-img,.d1c3-img,.d1c4-img,.d1c5-img,.d1c6-img,.d1c7-img,
-.d2c1-img,.d2c2-img,.d2c3-img,.d2c4-img,.d2c5-img,.d2c6-img,.d2c7-img,
+.d2c1-img,.d2c-img,.d2c2-img,.d2c3-img,.d2c4-img,.d2c5-img,.d2c6-img,.d2c7-img,
 .d3c1-img,.d3c2-img,.d3c3-img,.d3c4-img,.d3c5-img,.d3c6-img,.d3c7-img,.d3c8-img,.d3c9-img,
-.d4c1-img,.d4c2-img,.d4c3-img,.d4c4-img,.d4c5-img,.d4c6-img,.d4c7-img,
+.d4c1-img,.d4c-img,.d4c2-img,.d4c3-img,.d4c4-img,.d4c5-img,.d4c6-img,.d4c7-img,
 .d5c1-img,.d5c2-img,.d5c3-img,.d5c4-img,.d5c5-img,.d5c6-img,.d5c7-img,.d5c8-img,.d5c9-img{
-    
     width: 150px;
     height: 100px;
-    z-index: 1;
-}
-
-.D1RC1-content,.D1RC2-content,.D1RC3-content,.D1RC4-content,.D1RC5-content,.D1RC6-content,.D1RC7-content,
-.D2RC1-content,.D2RC2-content,.D2RC3-content,.D2RC4-content,.D2RC5-content,.D2RC6-content,.D2RC7-content,
-.D3RC1-content,.D3RC2-content,.D3RC3-content,.D3RC4-content,.D3RC5-content,.D3RC6-content,.D3RC7-content,.D3RC8-content,.D3RC9-content,
-.D4RC1-content,.D4RC2-content,.D4RC3-content,.D4RC4-content,.D4RC5-content,.D4RC6-content,.D4RC7-content,
-.D5RC1-content,.D5RC2-content,.D5RC3-content,.D5RC4-content,.D5RC5-content,.D5RC6-content,.D5RC7-content,.D5RC8-content,.D5RC9-content
-{
-    display:flex;
-    flex-direction: column;
-    justify-content: space-between;
-    margin-left:55px;
-    margin-right:10px;
-    margin-top: 20px;
-    flex:1;
+    object-fit: cover;
+    flex-shrink: 0;
+    position: relative;
     z-index: 1;
 }
 
@@ -827,6 +833,7 @@ button:hover{
     font-size:19px;
     display:flex;
     justify-content: flex-start;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -838,6 +845,7 @@ button:hover{
     display:flex;
     margin-bottom: 0;
     justify-content: space-between;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -847,6 +855,7 @@ button:hover{
 .D4RC1-icon3,.D4RC2-icon3,.D4RC3-icon3,.D4RC4-icon3,.D4RC5-icon3,.D4RC6-icon3,.D4RC7-icon3,
 .D5RC1-icon3,.D5RC2-icon3,.D5RC3-icon3,.D5RC4-icon3,.D5RC5-icon3,.D5RC6-icon3,.D5RC7-icon3,.D5RC8-icon3,.D5RC9-icon3{
     margin:10px;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 .D1-tips,.D2-tips,.D3-tips,.D4-tips,.D5-tips{
@@ -871,6 +880,7 @@ button:hover{
     padding-bottom: 15px;
     padding-left: 20px;
     background-color: rgba(83, 191, 130, 0.85);
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 .D1-tips-T,
@@ -885,6 +895,7 @@ button:hover{
     font-family: sans-serif;
     font-size:25px;
     background-color: rgba(83, 191, 130, 0.85);
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 
@@ -895,6 +906,7 @@ button:hover{
 .D5Tips-card1{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 15px;
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 
@@ -902,6 +914,7 @@ button:hover{
     height:250px;
     width:250px;
     border: 2px solid black;
+    position: relative; /* ensures z-index works — doodles stay behind */
     
 }
 
@@ -909,6 +922,7 @@ button:hover{
     height:250px;
     width:300px;
     border: 2px solid black;
+    position: relative; /* ensures z-index works — doodles stay behind */
     
 }
 
@@ -916,12 +930,14 @@ button:hover{
     height:250px;
     width:400px;
     border: 2px solid black;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 .D2placeimg{
     height:250px;
     width:400px;
     border: 2px solid black;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -931,6 +947,7 @@ button:hover{
     height:250px;
     width:350px;
     border: 2px solid black;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -938,6 +955,7 @@ button:hover{
     height:250px;
     width:250px;
     border: 2px solid black;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -945,12 +963,14 @@ button:hover{
     height:250px;
     width:450px;
     border: 2px solid black;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 .D4placeimg{
     height:250px;
     width:350px;
     border: 2px solid black;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -958,6 +978,7 @@ button:hover{
     height:250px;
     width:450px;
     border: 2px solid black;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -965,6 +986,7 @@ button:hover{
     height:350px;
     width:350px;
     border: 2px solid black;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -976,6 +998,7 @@ button:hover{
     font-family: sans-serif;
     font-size:20px;
     color:white;
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 
@@ -986,6 +1009,7 @@ button:hover{
 .D5Tips-card2{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 15px;
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 
@@ -999,6 +1023,7 @@ button:hover{
     font-family: sans-serif;
     font-size:20px;
     color:white;
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 .D1-Map,.D2-Map,.D3-Map,.D4-Map,.D5-Map{   
@@ -1023,13 +1048,14 @@ button:hover{
     
     border: 2px solid black;
     background-color: #53bf82;
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 .D1-Map-Title1:hover,
 .D2-Map-Title1:hover,
 .D3-Map-Title1:hover,
 .D4-Map-Title1:hover,
-.D5-Map-Title1:hover{ background-color: #28b5cb; color:white; z-index: 1;}
+.D5-Map-Title1:hover{ background-color: #28b5cb; color:white; position: relative; z-index: 1;}
 
 .D1-Map-Title2,.D2-Map-Title2,.D3-Map-Title2,.D4-Map-Title2,.D5-Map-Title2{
     padding-left: 30px;
@@ -1040,6 +1066,7 @@ button:hover{
     padding-bottom: 30px;
     padding-top: 30px;
     background-color: #53bf82;
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 
@@ -1054,6 +1081,7 @@ button:hover{
     justify-content: center;
     align-items: center;
     background-color: #53bf82;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
     
 }
@@ -1068,6 +1096,7 @@ button:hover{
     width: 1000px;
     height: 500px;
     display: block;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -1076,6 +1105,7 @@ button:hover{
     font-size: 20px;
     margin:20px;
     padding:20px;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -1109,6 +1139,7 @@ button:hover{
     padding-bottom: 20px;
     height:250px;
     width: 250px;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -1129,6 +1160,7 @@ button:hover{
     font-size:20px;
     color: #e4f1ed; 
     text-decoration: none;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -1144,6 +1176,7 @@ button:hover{
     padding-bottom: 20px;
     height:250px;
     width: 350px;
+    position: relative; /* ensures z-index works — doodles stay behind */
     z-index: 1;
 }
 
@@ -1159,6 +1192,7 @@ button:hover{
     font-family: sans-serif;
     font-size: 20px;
     color:white;
+    position: relative; /* ensures z-index works — doodles stay behind text */
     z-index: 1;
 }
 
@@ -1828,3 +1862,735 @@ button:hover{
     }
 
 }
+
+
+/* ============================================================
+   RESPONSIVE MEDIA QUERIES
+   ============================================================ */
+
+/* ============================================================
+   TABLET: 768px - 1199px
+   ============================================================ */
+@media (max-width: 1199px) and (min-width: 768px) {
+
+    /* ---- Hero Section ---- */
+    /* Reduce hero height and scale typography for tablet */
+    .hero {
+        height: 600px;
+    }
+    .hero-content h1 {
+        font-size: 48px;
+    }
+    .hero-content p,
+    .hero-content p span {
+        font-size: 20px;
+    }
+    .hero-content {
+        padding: 30px 40px;
+        max-width: 550px;
+    }
+
+    /* ---- Doodles: scale down on tablet ---- */
+    .doodle {
+        width: 30px !important;
+        height: 30px !important;
+    }
+    .hero-doodles .doodle,
+    .overview-doodles .doodle,
+    .features-doodles .doodle,
+    .sticky-nav-doodles .doodle,
+    .day1-doodles .doodle,
+    .d1-doodles .doodle,
+    .d1card-doodles .doodle,
+    .d1discp-doodles .doodle,
+    .d1r-doodles .doodle,
+    .d1-map-doodles .doodle,
+    .rec-doodles .doodle,
+    .d1-tips-doodles .doodle {
+        width: 24px !important;
+        height: 24px !important;
+    }
+
+    /* ---- Overview ---- */
+    .overview-content h1 {
+        font-size: 38px;
+        margin-bottom: 5%;
+    }
+
+    /* ---- Main Carousel ---- */
+    .carousel {
+        height: 70vh;
+    }
+    .slides {
+        max-width: 90vw;
+        width: auto;
+        height: 400px;
+    }
+
+    /* ---- Features Cards ---- */
+    .cards {
+        flex-wrap: wrap;
+        padding-left: 20px;
+    }
+    .C1, .C2, .C3, .C4, .C5 {
+        margin: 15px;
+        padding: 12px 20px;
+    }
+    .explaination {
+        font-size: 20px;
+        padding: 20px 25px;
+    }
+
+    /* ---- Sticky Nav ---- */
+    .sticky-nav {
+        padding-left: 20px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        gap: 5px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    .Day1, .Day2, .Day3, .Day4, .Day5 {
+        font-size: 20px;
+        padding: 8px 14px;
+        white-space: nowrap;
+    }
+
+    /* ---- Day Section Headings ---- */
+    .D1 h2, .D2 h2, .D3 h2, .D4 h2, .D5 h2 {
+        font-size: 26px;
+    }
+    .D1C, .D2C, .D3C, .D4C, .D5C {
+        font-size: 24px;
+    }
+
+    /* ---- Day Carousels ---- */
+    .D1carousel, .D2carousel, .D3carousel, .D4carousel, .D5carousel {
+        height: 60vh;
+    }
+    .D1slides, .D2slides, .D3slides, .D4slides, .D5slides {
+        max-width: 90vw;
+        width: auto;
+        height: 350px;
+    }
+
+    /* ---- Day Cards (Travel Pace / Mileage) ---- */
+    .D1cards, .D2cards, .D3cards, .D4cards, .D5cards {
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+    .D1C1, .D1C2, .D2C1, .D2C2, .D3C1, .D3C2, .D4C1, .D4C2, .D5C1, .D5C2 {
+        margin: 15px;
+        padding: 12px 20px;
+    }
+    .D1C1-T, .D1C2-T, .D2C1-T, .D2C2-T, .D3C1-T, .D3C2-T, .D4C1-T, .D4C2-T, .D5C1-T, .D5C2-T {
+        font-size: 20px;
+    }
+
+    /* ---- Day Description ---- */
+    .D1discp, .D2discp, .D3discp, .D4discp, .D5discp {
+        font-size: 20px;
+        padding: 20px 25px;
+    }
+
+    /* ---- Route Timeline Cards ---- */
+    .D1RC1, .D1RC2, .D1RC3, .D1RC4, .D1RC5, .D1RC6, .D1RC7,
+    .D2RC1, .D2RC2, .D2RC3, .D2RC4, .D2RC5, .D2RC6, .D2RC7,
+    .D3RC1, .D3RC2, .D3RC3, .D3RC4, .D3RC5, .D3RC6, .D3RC7, .D3RC8, .D3RC9,
+    .D4RC1, .D4RC2, .D4RC3, .D4RC4, .D4RC5, .D4RC6, .D4RC7,
+    .D5RC1, .D5RC2, .D5RC3, .D5RC4, .D5RC5, .D5RC6, .D5RC7, .D5RC8, .D5RC9 {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        min-height: 120px;
+        margin-top: 20px;
+    }
+    .d1c1-img, .d1c2-img, .d1c3-img, .d1c4-img, .d1c5-img, .d1c6-img, .d1c7-img,
+    .d2c1-img, .d2c2-img, .d2c3-img, .d2c4-img, .d2c5-img, .d2c6-img, .d2c7-img,
+    .d3c1-img, .d3c2-img, .d3c3-img, .d3c4-img, .d3c5-img, .d3c6-img, .d3c7-img, .d3c8-img, .d3c9-img,
+    .d4c1-img, .d4c2-img, .d4c3-img, .d4c4-img, .d4c5-img, .d4c6-img, .d4c7-img,
+    .d5c1-img, .d5c2-img, .d5c3-img, .d5c4-img, .d5c5-img, .d5c6-img, .d5c7-img, .d5c8-img, .d5c9-img {
+        width: 120px;
+        height: 80px;
+    }
+    .D1RC1-content h3, .D1RC2-content h3, .D1RC3-content h3, .D1RC4-content h3, .D1RC5-content h3, .D1RC6-content h3, .D1RC7-content h3,
+    .D2RC1-content h3, .D2RC2-content h3, .D2RC3-content h3, .D2RC4-content h3, .D2RC5-content h3, .D2RC6-content h3, .D2RC7-content h3,
+    .D3RC1-content h3, .D3RC2-content h3, .D3RC3-content h3, .D3RC4-content h3, .D3RC5-content h3, .D3RC6-content h3, .D3RC7-content h3, .D3RC8-content h3, .D3RC9-content h3,
+    .D4RC1-content h3, .D4RC2-content h3, .D4RC3-content h3, .D4RC4-content h3, .D4RC5-content h3, .D4RC6-content h3, .D4RC7-content h3,
+    .D5RC1-content h3, .D5RC2-content h3, .D5RC3-content h3, .D5RC4-content h3, .D5RC5-content h3, .D5RC6-content h3, .D5RC7-content h3, .D5RC8-content h3, .D5RC9-content h3 {
+        font-size: 16px;
+    }
+    .D1RC1-content, .D1RC2-content, .D1RC3-content, .D1RC4-content, .D1RC5-content, .D1RC6-content, .D1RC7-content,
+    .D2RC1-content, .D2RC2-content, .D2RC3-content, .D2RC4-content, .D2RC5-content, .D2RC6-content, .D2RC7-content,
+    .D3RC1-content, .D3RC2-content, .D3RC3-content, .D3RC4-content, .D3RC5-content, .D3RC6-content, .D3RC7-content, .D3RC8-content, .D3RC9-content,
+    .D4RC1-content, .D4RC2-content, .D4RC3-content, .D4RC4-content, .D4RC5-content, .D4RC6-content, .D4RC7-content,
+    .D5RC1-content, .D5RC2-content, .D5RC3-content, .D5RC4-content, .D5RC5-content, .D5RC6-content, .D5RC7-content, .D5RC8-content, .D5RC9-content {
+        margin-left: 30px;
+    }
+
+    /* ---- Tips Section ---- */
+    .D1Tips-container, .D2Tips-container, .D3Tips-container, .D4Tips-container, .D5Tips-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .D1-tips-T, .D2-tips-T, .D3-tips-T, .D4-tips-T, .D5-tips-T {
+        font-size: 22px;
+    }
+    .D1Tips-card1 p, .D2Tips-card1 p, .D3Tips-card1 p, .D4Tips-card1 p, .D5Tips-card1 p,
+    .D1Tips-card2 p, .D2Tips-card2 p, .D3Tips-card2 p, .D4Tips-card2 p, .D5Tips-card2 p {
+        font-size: 17px;
+    }
+    .D1carimg, .D2carimg, .D3carimg, .D4carimg, .D5carimg,
+    .D1placeimg, .D2placeimg, .D3placeimg, .D4placeimg, .D5placeimg {
+        max-width: 100%;
+        height: auto;
+        width: auto;
+    }
+
+    /* ---- Map Section ---- */
+    .D1-Map-Title1, .D2-Map-Title1, .D3-Map-Title1, .D4-Map-Title1, .D5-Map-Title1 {
+        font-size: 32px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    .D1-Map-Card iframe, .D2-Map-Card iframe, .D3-Map-Card iframe, .D4-Map-Card iframe, .D5-Map-Card iframe {
+        width: 100%;
+        height: 350px;
+        padding-left: 20px;
+    }
+
+    /* ---- Recommendations ---- */
+    .D1-Recommendations1, .D1-Recommendations2,
+    .D2-Recommendations1, .D2-Recommendations2,
+    .D3-Recommendations1, .D3-Recommendations2,
+    .D4-Recommendations1, .D4-Recommendations2,
+    .D5-Recommendations1, .D5-Recommendations2 {
+        font-size: 26px;
+    }
+    .D1-R1-disc p, .D1-R2-disc p, .D2-R1-disc p, .D2-R2-disc p,
+    .D3-R1-disc p, .D3-R2-disc p, .D4-R1-disc p, .D4-R2-disc p,
+    .D5-R1-disc p, .D5-R2-disc p {
+        font-size: 17px;
+    }
+    .D1-R1-img, .D2-R1-img, .D3-R1-img, .D4-R1-img, .D5-R1-img,
+    .D1-R2-img, .D2-R2-img, .D3-R2-img, .D4-R2-img, .D5-R2-img {
+        max-width: 100%;
+        height: auto;
+        width: auto;
+        max-height: 200px;
+    }
+
+    /* ---- Contact Section ---- */
+    .contact-title {
+        font-size: 34px;
+    }
+    .contact-info {
+        gap: 20px;
+    }
+    .info-card {
+        padding: 30px;
+    }
+    .contact-form {
+        padding: 30px;
+    }
+    .contact-form h3 {
+        font-size: 26px;
+    }
+}
+
+/* ============================================================
+   MOBILE: below 768px
+   ============================================================ */
+@media (max-width: 767px) {
+
+    /* ---- Global: prevent horizontal scroll ---- */
+    body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    /* ---- Hero Section ---- */
+    .hero {
+        height: 500px;
+        padding-top: 40px;
+        background-position: 70% center;
+    }
+    .hero-content {
+        padding: 20px 25px;
+        max-width: 100%;
+    }
+    .hero-content h1 {
+        font-size: 32px;
+        letter-spacing: 1px;
+    }
+    .hero-content p,
+    .hero-content p span,
+    .mountains, .Island, .sand, .beaches {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+    .hero-content button {
+        padding: 12px 25px;
+        font-size: 15px;
+    }
+
+    /* ---- Doodles: scale down for mobile ---- */
+    .doodle {
+        width: 20px !important;
+        height: 20px !important;
+    }
+    .hero-doodles .doodle,
+    .overview-doodles .doodle,
+    .features-doodles .doodle,
+    .sticky-nav-doodles .doodle,
+    .day1-doodles .doodle,
+    .d1-doodles .doodle,
+    .d1card-doodles .doodle,
+    .d1discp-doodles .doodle,
+    .d1r-doodles .doodle,
+    .d1-map-doodles .doodle,
+    .rec-doodles .doodle,
+    .d1-tips-doodles .doodle {
+        width: 16px !important;
+        height: 16px !important;
+    }
+
+    /* ---- Overview ---- */
+    .overview {
+        height: 70px;
+    }
+    .overview-content h1 {
+        font-size: 28px;
+        margin-bottom: 3%;
+        margin-top: 5px;
+    }
+
+    /* ---- Global: all sections use full width ---- */
+    section, .hero, .overview, .carousel, .features,
+    .sticky-nav,
+    #DAY\ 1, #DAY\ 2, #DAY\ 3, #DAY\ 4, #DAY\ 5,
+    .D1, .D2, .D3, .D4, .D5,
+    .D1R, .D2R, .D3R, .D4R, .D5R,
+    .D1-tips, .D2-tips, .D3-tips, .D4-tips, .D5-tips,
+    .D1-Map, .D2-Map, .D3-Map, .D4-Map, .D5-Map,
+    .D1-Recommendations, .D2-Recommendations, .D3-Recommendations, .D4-Recommendations, .D5-Recommendations {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* All doodle containers must clip their absolutely-positioned SVGs */
+    .doodles,
+    .hero-doodles, .overview-doodles, .features-doodles,
+    .sticky-nav-doodles, .day1-doodles, .d1-doodles,
+    .d1card-doodles, .d1discp-doodles, .d1r-doodles,
+    .d1-map-doodles, .rec-doodles, .d1-tips-doodles {
+        overflow: hidden !important;
+        width: 100% !important;
+    }
+
+    /* ---- Hero Section ---- */
+    .hero {
+        height: 500px;
+        padding-top: 40px;
+        background-position: 70% center;
+    }
+    .hero-content {
+        padding: 20px 25px;
+        max-width: 100%;
+    }
+    .hero-content h1 {
+        font-size: 32px;
+        letter-spacing: 1px;
+    }
+    .hero-content p,
+    .hero-content p span,
+    .mountains, .Island, .sand, .beaches {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+    .hero-content button {
+        padding: 12px 25px;
+        font-size: 15px;
+    }
+
+    /* ---- Doodles: scale down for mobile ---- */
+    .doodle {
+        width: 20px !important;
+        height: 20px !important;
+    }
+    .hero-doodles .doodle,
+    .overview-doodles .doodle,
+    .features-doodles .doodle,
+    .sticky-nav-doodles .doodle,
+    .day1-doodles .doodle,
+    .d1-doodles .doodle,
+    .d1card-doodles .doodle,
+    .d1discp-doodles .doodle,
+    .d1r-doodles .doodle,
+    .d1-map-doodles .doodle,
+    .rec-doodles .doodle,
+    .d1-tips-doodles .doodle {
+        width: 16px !important;
+        height: 16px !important;
+    }
+
+    /* ---- Overview ---- */
+    .overview {
+        height: 70px;
+    }
+    .overview-content h1 {
+        font-size: 28px;
+        margin-bottom: 3%;
+        margin-top: 5px;
+    }
+
+    /* ---- Main Carousel ---- */
+    .carousel {
+        height: 50vh;
+    }
+    .slides {
+        max-width: 100%;
+        width: 100%;
+        height: 280px;
+    }
+    .prev, .next {
+        padding: 10px;
+        font-size: 18px;
+    }
+
+    /* ---- Features Cards ---- */
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 0;
+        width: 100%;
+    }
+    .C1, .C2, .C3, .C4, .C5 {
+        margin: 8px 0;
+        padding: 10px 18px;
+        width: 90%;
+        max-width: 90%;
+        text-align: center;
+    }
+    .explaination {
+        font-size: 16px;
+        padding: 15px 20px;
+    }
+
+    /* ---- Sticky Nav ---- */
+    .sticky-nav {
+        padding-left: 10px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        gap: 4px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        flex-wrap: nowrap;
+    }
+    .Day1, .Day2, .Day3, .Day4, .Day5 {
+        font-size: 16px;
+        padding: 6px 10px;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    /* ---- Day Section Headings ---- */
+    .D1 h2, .D2 h2, .D3 h2, .D4 h2, .D5 h2 {
+        font-size: 22px;
+        padding-top: 15px;
+        margin-left: 3%;
+    }
+    .D1C, .D2C, .D3C, .D4C, .D5C {
+        font-size: 20px;
+        margin-left: 3%;
+    }
+
+    /* ---- Day Carousels ---- */
+    .D1carousel, .D2carousel, .D3carousel, .D4carousel, .D5carousel {
+        height: 40vh;
+    }
+    .D1slides, .D2slides, .D3slides, .D4slides, .D5slides {
+        max-width: 100%;
+        width: 100%;
+        height: 220px;
+    }
+    .D1prev, .D1next, .D2prev, .D2next, .D3prev, .D3next, .D4prev, .D4next, .D5prev, .D5next {
+        padding: 8px;
+        font-size: 16px;
+    }
+
+    /* ---- Day Cards (Travel Pace / Mileage) ---- */
+    .D1cards, .D2cards, .D3cards, .D4cards, .D5cards {
+        flex-direction: column;
+        align-items: center;
+        padding: 8px;
+        width: 100%;
+    }
+    .D1C1, .D1C2, .D2C1, .D2C2, .D3C1, .D3C2, .D4C1, .D4C2, .D5C1, .D5C2 {
+        margin: 8px;
+        padding: 10px 18px;
+        width: 80%;
+        max-width: 80%;
+        text-align: center;
+    }
+    .D1C1-T, .D1C2-T, .D2C1-T, .D2C2-T, .D3C1-T, .D3C2-T, .D4C1-T, .D4C2-T, .D5C1-T, .D5C2-T {
+        font-size: 18px;
+    }
+    .D1C1-D, .D1C2-D, .D2C1-D, .D2C2-D, .D3C1-D, .D3C2-D, .D4C1-D, .D4C2-D, .D5C1-D, .D5C2-D {
+        font-size: 13px;
+    }
+
+    /* ---- Day Description ---- */
+    .D1discp, .D2discp, .D3discp, .D4discp, .D5discp {
+        font-size: 16px;
+        padding: 15px 18px;
+    }
+
+    /* ---- Route Timeline ---- */
+    .D1rt, .D2rt, .D3rt, .D4rt, .D5rt {
+        font-size: 20px;
+        padding: 10px;
+    }
+
+    /* Stack route timeline vertically on mobile */
+    .D1-C1, .D1-C2, .D1-C3, .D1-C4, .D1-C5, .D1-C6, .D1-C7,
+    .D2-C1, .D2-C2, .D2-C3, .D2-C4, .D2-C5, .D2-C6, .D2-C7,
+    .D3-C1, .D3-C2, .D3-C3, .D3-C4, .D3-C5, .D3-C6, .D3-C7, .D3-C8, .D3-C9,
+    .D4-C1, .D4-C2, .D4-C3, .D4-C4, .D4-C5, .D4-C6, .D4-C7,
+    .D5-C1, .D5-C2, .D5-C3, .D5-C4, .D5-C5, .D5-C6, .D5-C7, .D5-C8, .D5-C9 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-bottom: 15px;
+        padding-top: 15px;
+    }
+
+    /* Left column (time + icon) becomes horizontal on mobile */
+    .D1C1-Left, .D1C2-Left, .D1C3-Left, .D1C4-Left, .D1C5-Left, .D1C6-Left, .D1C7-Left,
+    .D2C1-Left, .D2C2-Left, .D2C3-Left, .D2C4-Left, .D2C5-Left, .D2C6-Left, .D2C7-Left,
+    .D3C1-Left, .D3C2-Left, .D3C3-Left, .D3C4-Left, .D3C5-Left, .D3C6-Left, .D3C7-Left, .D3C8-Left, .D3C9-Left,
+    .D4C1-Left, .D4C2-Left, .D4C3-Left, .D4C4-Left, .D4C5-Left, .D4C6-Left, .D4C7-Left,
+    .D5C1-Left, .D5C2-Left, .D5C3-Left, .D5C4-Left, .D5C5-Left, .D5C6-Left, .D5C7-Left, .D5C8-Left, .D5C9-Left {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        padding-left: 15px;
+    }
+    .D1C1-time, .D1C2-time, .D1C3-time, .D1C4-time, .D1C5-time, .D1C6-time, .D1C7-time,
+    .D2C1-time, .D2C2-time, .D2C3-time, .D2C4-time, .D2C5-time, .D2C6-time, .D2C7-time,
+    .D3C1-time, .D3C2-time, .D3C3-time, .D3C4-time, .D3C5-time, .D3C6-time, .D3C7-time, .D3C8-time, .D3C9-time,
+    .D4C1-time, .D4C2-time, .D4C3-time, .D4C4-time, .D4C5-time, .D4C6-time, .D4C7-time,
+    .D5C1-time, .D5C2-time, .D5C3-time, .D5C4-time, .D5C5-time, .D5C6-time, .D5C7-time, .D5C8-time, .D5C9-time {
+        padding-left: 0;
+        font-size: 16px;
+    }
+    .D1C1-icon, .D1C2-icon, .D1C3-icon, .D1C4-icon, .D1C5-icon, .D1C6-icon, .D1C7-icon,
+    .D2C1-icon, .D2C2-icon, .D2C3-icon, .D2C4-icon, .D2C5-icon, .D2C6-icon, .D2C7-icon,
+    .D3C1-icon, .D3C2-icon, .D3C3-icon, .D3C4-icon, .D3C5-icon, .D3C6-icon, .D3C7-icon, .D3C8-icon, .D3C9-icon,
+    .D4C1-icon, .D4C2-icon, .D4C3-icon, .D4C4-icon, .D4C5-icon, .D4C6-icon, .D4C7-icon,
+    .D5C1-icon, .D5C2-icon, .D5C3-icon, .D5C4-icon, .D5C5-icon, .D5C6-icon, .D5C7-icon, .D5C8-icon, .D5C9-icon {
+        padding-left: 0;
+    }
+    .D1C1-line, .D1C2-line, .D1C3-line, .D1C4-line, .D1C5-line, .D1C6-line, .D1C7-line,
+    .D2C1-line, .D2C2-line, .D2C3-line, .D2C4-line, .D2C5-line, .D2C6-line, .D2C7-line,
+    .D3C1-line, .D3C2-line, .D3C3-line, .D3C4-line, .D3C5-line, .D3C6-line, .D3C7-line, .D3C8-line, .D3C9-line,
+    .D4C1-line, .D4C2-line, .D4C3-line, .D4C4-line, .D4C5-line, .D4C6-line, .D4C7-line,
+    .D5C1-line, .D5C2-line, .D5C3-line, .D5C4-line, .D5C5-line, .D5C6-line, .D5C7-line, .D5C8-line, .D5C9-line {
+        display: none;
+    }
+
+    /* Route cards full width on mobile */
+    .D1RC1, .D1RC2, .D1RC3, .D1RC4, .D1RC5, .D1RC6, .D1RC7,
+    .D2RC1, .D2RC2, .D2RC3, .D2RC4, .D2RC5, .D2RC6, .D2RC7,
+    .D3RC1, .D3RC2, .D3RC3, .D3RC4, .D3RC5, .D3RC6, .D3RC7, .D3RC8, .D3RC9,
+    .D4RC1, .D4RC2, .D4RC3, .D4RC4, .D4RC5, .D4RC6, .D4RC7,
+    .D5RC1, .D5RC2, .D5RC3, .D5RC4, .D5RC5, .D5RC6, .D5RC7, .D5RC8, .D5RC9 {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        min-height: 100px;
+        margin-top: 10px;
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+    .d1c1-img, .d1c2-img, .d1c3-img, .d1c4-img, .d1c5-img, .d1c6-img, .d1c7-img,
+    .d2c1-img, .d2c2-img, .d2c3-img, .d2c4-img, .d2c5-img, .d2c6-img, .d2c7-img,
+    .d3c1-img, .d3c2-img, .d3c3-img, .d3c4-img, .d3c5-img, .d3c6-img, .d3c7-img, .d3c8-img, .d3c9-img,
+    .d4c1-img, .d4c2-img, .d4c3-img, .d4c4-img, .d4c5-img, .d4c6-img, .d4c7-img,
+    .d5c1-img, .d5c2-img, .d5c3-img, .d5c4-img, .d5c5-img, .d5c6-img, .d5c7-img, .d5c8-img, .d5c9-img {
+        width: 80px;
+        height: 60px;
+    }
+    .D1RC1-content, .D1RC2-content, .D1RC3-content, .D1RC4-content, .D1RC5-content, .D1RC6-content, .D1RC7-content,
+    .D2RC1-content, .D2RC2-content, .D2RC3-content, .D2RC4-content, .D2RC5-content, .D2RC6-content, .D2RC7-content,
+    .D3RC1-content, .D3RC2-content, .D3RC3-content, .D3RC4-content, .D3RC5-content, .D3RC6-content, .D3RC7-content, .D3RC8-content, .D3RC9-content,
+    .D4RC1-content, .D4RC2-content, .D4RC3-content, .D4RC4-content, .D4RC5-content, .D4RC6-content, .D4RC7-content,
+    .D5RC1-content, .D5RC2-content, .D5RC3-content, .D5RC4-content, .D5RC5-content, .D5RC6-content, .D5RC7-content, .D5RC8-content, .D5RC9-content {
+        margin-left: 15px;
+        margin-top: 10px;
+    }
+    .D1RC1-content h3, .D1RC2-content h3, .D1RC3-content h3, .D1RC4-content h3, .D1RC5-content h3, .D1RC6-content h3, .D1RC7-content h3,
+    .D2RC1-content h3, .D2RC2-content h3, .D2RC3-content h3, .D2RC4-content h3, .D2RC5-content h3, .D2RC6-content h3, .D2RC7-content h3,
+    .D3RC1-content h3, .D3RC2-content h3, .D3RC3-content h3, .D3RC4-content h3, .D3RC5-content h3, .D3RC6-content h3, .D3RC7-content h3, .D3RC8-content h3, .D3RC9-content h3,
+    .D4RC1-content h3, .D4RC2-content h3, .D4RC3-content h3, .D4RC4-content h3, .D4RC5-content h3, .D4RC6-content h3, .D4RC7-content h3,
+    .D5RC1-content h3, .D5RC2-content h3, .D5RC3-content h3, .D5RC4-content h3, .D5RC5-content h3, .D5RC6-content h3, .D5RC7-content h3, .D5RC8-content h3, .D5RC9-content h3 {
+        font-size: 14px;
+    }
+    .D1RC1-icons, .D1RC2-icons, .D1RC3-icons, .D1RC4-icons, .D1RC5-icons, .D1RC6-icons, .D1RC7-icons,
+    .D2RC1-icons, .D2RC2-icons, .D2RC3-icons, .D2RC4-icons, .D2RC5-icons, .D2RC6-icons, .D2RC7-icons,
+    .D3RC1-icons, .D3RC2-icons, .D3RC3-icons, .D3RC4-icons, .D3RC5-icons, .D3RC6-icons, .D3RC7-icons, .D3RC8-icons, .D3RC9-icons,
+    .D4RC1-icons, .D4RC2-icons, .D4RC3-icons, .D4RC4-icons, .D4RC5-icons, .D4RC6-icons, .D4RC7-icons,
+    .D5RC1-icons, .D5RC2-icons, .D5RC3-icons, .D5RC4-icons, .D5RC5-icons, .D5RC6-icons, .D5RC7-icons, .D5RC8-icons, .D5RC9-icons {
+        font-size: 12px;
+    }
+    .D1RC1-icon3, .D1RC2-icon3, .D1RC3-icon3, .D1RC4-icon3, .D1RC5-icon3, .D1RC6-icon3, .D1RC7-icon3,
+    .D2RC1-icon3, .D2RC2-icon3, .D2RC3-icon3, .D2RC4-icon3, .D2RC5-icon3, .D2RC6-icon3, .D2RC7-icon3,
+    .D3RC1-icon3, .D3RC2-icon3, .D3RC3-icon3, .D3RC4-icon3, .D3RC5-icon3, .D3RC6-icon3, .D3RC7-icon3, .D3RC8-icon3, .D3RC9-icon3,
+    .D4RC1-icon3, .D4RC2-icon3, .D4RC3-icon3, .D4RC4-icon3, .D4RC5-icon3, .D4RC6-icon3, .D4RC7-icon3,
+    .D5RC1-icon3, .D5RC2-icon3, .D5RC3-icon3, .D5RC4-icon3, .D5RC5-icon3, .D5RC6-icon3, .D5RC7-icon3, .D5RC8-icon3, .D5RC9-icon3 {
+        font-size: 12px;
+        margin: 5px;
+    }
+
+    /* ---- Tips Section ---- */
+    .D1Tips-container, .D2Tips-container, .D3Tips-container, .D4Tips-container, .D5Tips-container {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .D1-tips-T, .D2-tips-T, .D3-tips-T, .D4-tips-T, .D5-tips-T {
+        font-size: 18px;
+        padding-left: 10px;
+    }
+    .D1Tips-card1, .D2Tips-card1, .D3Tips-card1, .D4Tips-card1, .D5Tips-card1,
+    .D1Tips-card2, .D2Tips-card2, .D3Tips-card2, .D4Tips-card2, .D5Tips-card2 {
+        width: 100%;
+        text-align: center;
+    }
+    .D1Tips-card1 p, .D2Tips-card1 p, .D3Tips-card1 p, .D4Tips-card1 p, .D5Tips-card1 p,
+    .D1Tips-card2 p, .D2Tips-card2 p, .D3Tips-card2 p, .D4Tips-card2 p, .D5Tips-card2 p {
+        font-size: 15px;
+    }
+    .D1carimg, .D2carimg, .D3carimg, .D4carimg, .D5carimg,
+    .D1placeimg, .D2placeimg, .D3placeimg, .D4placeimg, .D5placeimg {
+        max-width: 100%;
+        height: auto;
+        width: auto;
+        max-height: 200px;
+    }
+
+    /* ---- Map Section ---- */
+    .D1-Map-Title1, .D2-Map-Title1, .D3-Map-Title1, .D4-Map-Title1, .D5-Map-Title1 {
+        font-size: 24px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+    .D1-Map-Title2, .D2-Map-Title2, .D3-Map-Title2, .D4-Map-Title2, .D5-Map-Title2 {
+        font-size: 16px;
+        padding: 15px;
+    }
+    .D1-Map-Card iframe, .D2-Map-Card iframe, .D3-Map-Card iframe, .D4-Map-Card iframe, .D5-Map-Card iframe {
+        width: 100%;
+        height: 250px;
+        padding-left: 0;
+    }
+    .D1-Map-Card, .D2-Map-Card, .D3-Map-Card, .D4-Map-Card, .D5-Map-Card {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .D1-Map-Icon, .D2-Map-Icon, .D3-Map-Icon, .D4-Map-Icon, .D5-Map-Icon {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    /* ---- Recommendations ---- */
+    .D1-Recommendations1, .D1-Recommendations2,
+    .D2-Recommendations1, .D2-Recommendations2,
+    .D3-Recommendations1, .D3-Recommendations2,
+    .D4-Recommendations1, .D4-Recommendations2,
+    .D5-Recommendations1, .D5-Recommendations2 {
+        font-size: 22px;
+        padding-left: 10px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+    .D1-R1-disc, .D1-R2-disc, .D2-R1-disc, .D2-R2-disc,
+    .D3-R1-disc, .D3-R2-disc, .D4-R1-disc, .D4-R2-disc,
+    .D5-R1-disc, .D5-R2-disc {
+        padding-left: 10px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    .D1-R1-disc p, .D1-R2-disc p, .D2-R1-disc p, .D2-R2-disc p,
+    .D3-R1-disc p, .D3-R2-disc p, .D4-R1-disc p, .D4-R2-disc p,
+    .D5-R1-disc p, .D5-R2-disc p {
+        font-size: 15px;
+        padding-left: 10px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    .D1-R1-img, .D2-R1-img, .D3-R1-img, .D4-R1-img, .D5-R1-img,
+    .D1-R2-img, .D2-R2-img, .D3-R2-img, .D4-R2-img, .D5-R2-img {
+        max-width: 100%;
+        height: auto;
+        width: auto;
+        max-height: 180px;
+        padding-left: 10px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    .D1-R1-link, .D1-R2-link, .D2-R1-link, .D2-R2-link,
+    .D3-R1-link, .D3-R2-link, .D4-R1-link, .D4-R2-link,
+    .D5-R1-link, .D5-R2-link {
+        font-size: 16px;
+        padding-left: 10px;
+    }
+
+    /* ---- Contact Section ---- */
+    .contact {
+        padding: 40px 15px;
+    }
+    .contact-title {
+        font-size: 28px;
+    }
+    .contact-description {
+        font-size: 15px;
+    }
+    .contact-info {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+    .info-card {
+        padding: 20px;
+    }
+    .info-value {
+        font-size: 18px;
+    }
+    .contact-form {
+        padding: 20px;
+    }
+    .contact-form h3 {
+        font-size: 22px;
+    }
+    .input-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    .input-group input,
+    .input-group textarea {
+        font-size: 14px;
+        padding: 12px;
+    }
+    .contact-form button {
+        font-size: 15px;
+        padding: 14px;
+    }
+}
+
+/* ============================================================
+   END RESPONSIVE MEDIA QUERIES
+   ============================================================ */
